@@ -16,5 +16,7 @@ Eric wants us to each send an intro email to each other with the following info:
 
 Sounds like a good idea to me.  Even though I already know Mark fairly well.  We were lab partners for all of CIS 451.  I'm still not sure if that's a good or a bad thing, but I'm pretty sure Mark won't care if I say that.
 
+I'm about ready to do more work on setting this up.  Going to see if I can add Dr. Adams as a member of this respository.
+
 Contacted Mark to add two 'busy' blocks to our combined schedules as Professor Trefftz wants me to sit in on their bi-weekly research activites meeting with Professor Kurmas, and Professor Scrippts.
 
