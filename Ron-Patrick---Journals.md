@@ -14,9 +14,11 @@ Eric wants us to each send an intro email to each other with the following info:
 - Are there any technologies that you are familiar with and would like to use?
 - Are there any technologies you'd like to try to learn this semester?
 
-Sounds like a good idea to me.  Even though I already know Mark fairly well.  We were lab partners for all of CIS 451.  I'm still not sure if that's a good or a bad thing, but I'm pretty sure Mark won't care if I say that.
+Sounds like a good idea to me.  Even though I already know Mark fairly well.  We were lab partners for all of CIS 451.  I'm still not sure if that's a good or a bad thing, but I'm pretty sure Mark won't care if I say that.  Also he likes to surreptitiously point out my flaws.
 
 I'm about ready to do more work on setting this up.  Going to see if I can add Dr. Adams as a member of this respository.
 
 Contacted Mark to add two 'busy' blocks to our combined schedules as Professor Trefftz wants me to sit in on their bi-weekly research activites meeting with Professor Kurmas, and Professor Scrippts.
 
+1/13/17 6:48pm 
+starting work on trying to figure out what to do with ZenHub
