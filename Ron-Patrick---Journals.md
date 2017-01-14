@@ -29,3 +29,6 @@ starting work on trying to figure out what to do with ZenHub
 - 7:40pm I think that'll work for a product backlog.  Just create an issue in the issues tab and then it can be prioritized in the boards tab simply by dragging it up or down.
 - 7:43pm Going to construct an intro email to send everyone with said items.
 - 8:21pm Long-winded intro email constructed and sent to everyone on the team.
+
+1/14/17
+- 11:51am Going to read some more of The Lean Startup
