@@ -18,10 +18,11 @@ Sounds like a good idea to me.  Even though I already know Mark fairly well.  We
 
 I'm about ready to do more work on setting this up.  Going to see if I can add Dr. Adams as a member of this respository.
 
-Contacted Mark to add two 'busy' blocks to our combined schedules as Professor Trefftz wants me to sit in on their bi-weekly research activites meeting with Professor Kurmas, and Professor Scrippts.
+Contacted Mark to add two 'busy' blocks to our combined schedules as Professor Trefftz wants me to sit in on their bi-weekly research activities meeting with Professor Kurmas, and Professor Scripps.
 
 1/13/17 6:48pm 
 starting work on trying to figure out what to do with ZenHub
 - 6:55pm Alright, now I have ZenHub for chrome.
 - 6:56pm Going to see what 'scrum' is.  I didn't come through the CIS 350 pathway.  So I've never seen or heard of 'scrum' before in my life.
 - 7:11pm Ok.  Scrum just seems like a philosophy of group projects.  It doesn't really say what to do with it.  That's great, we have a prioritized backlog and sprints and the group is supposed to meet every day and call the meeting a special name.  It's a "scrum" meeting.  Two week blocks are called sprints.  Pretty much we're just breaking the project down into small parts and setting a timeline for each of those parts to get finished then meeting every day to discuss the progress of those small parts.  Do we just pick a spot to put our prioritized backlog or do they provide some sort of software to do it?
+- 7:26pm Might be able to use the "issues", "boards" and "milestones" added by ZenHub to implement a product backlog.  Looking for something we can enter small chunks of progress in and move them around according to priority.  For example, "Getting everyone up to speed on The Lean Startup book" or "Narrow down a project idea"  I'm going to investigate.
