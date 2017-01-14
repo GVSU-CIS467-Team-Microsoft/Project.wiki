@@ -34,3 +34,4 @@ starting work on trying to figure out what to do with ZenHub
 - 11:51am Going to read some more of The Lean Startup
 - 12:41pm Read about 20 pages
 - 1:10pm Continued reading through Microsoft Code Stories for more ideas.
+- 1:43pm Read them all.  Except for the ones dealing with machine learning, none of them sound like they're in my wheelhouse.  The rest of them are about some kind of web interface fixer-upper.  Transferring data from one cloud to another?  Predicting hypoglycemic events for diabetic patients sounds useful.  How do I get my own idea from something like that?
