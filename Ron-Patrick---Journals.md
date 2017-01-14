@@ -32,3 +32,4 @@ starting work on trying to figure out what to do with ZenHub
 
 1/14/17
 - 11:51am Going to read some more of The Lean Startup
+- 12:41pm Read about 20 pages
