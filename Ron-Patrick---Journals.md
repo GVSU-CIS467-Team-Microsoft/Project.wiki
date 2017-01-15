@@ -37,3 +37,4 @@ starting work on trying to figure out what to do with ZenHub
 - 1:43pm Read them all.  Except for the ones dealing with machine learning, none of them sound like they're in my wheelhouse.  The rest of them are about some kind of web interface fixer-upper.  Transferring data from one cloud to another?  Predicting hypoglycemic events for diabetic patients sounds useful.  How do I get my own idea from something like that?
 
 - 7:10pm started bootcamp-git
+- 8:39pm finished bootcamp-git
