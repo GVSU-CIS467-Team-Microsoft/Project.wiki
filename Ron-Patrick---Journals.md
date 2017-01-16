@@ -38,3 +38,7 @@ starting work on trying to figure out what to do with ZenHub
 
 - 7:10pm started bootcamp-git
 - 8:39pm finished bootcamp-git
+
+1/16/17
+- 3:10pm tested out Skype on Chrome. Didn't work.  Switched Firefox.  Works fine.  Tested audio with Mark and Reese.
+Worked great.  Left it running on mute until 4pm or so.
