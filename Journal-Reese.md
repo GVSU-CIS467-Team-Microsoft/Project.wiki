@@ -13,3 +13,6 @@ Eric requested that the team answer the following questions, replied to email wi
 - Are there any technologies that you are familiar with and would like to use?
 - Are there any technologies you'd like to try to learn this semester?
 
+1:00pm - 2:00pm:
+Read the 90 page zenhub book
+
