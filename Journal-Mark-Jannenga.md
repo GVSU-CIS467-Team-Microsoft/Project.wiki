@@ -18,4 +18,12 @@ Joined GitHub organization created by Ron. Created a repository to be used for t
 1/14/2017  
 
 4:15 p.m. - 4:45 p.m.  
-Composed a rather long email introducing myself, my interests, skills, etc. to the group in response to Ron's intro.
+Composed a rather long email introducing myself, my interests, skills, etc. to the group in response to Ron's intro.  
+
+1/16/2017  
+
+3:00 p.m. - 4:00 p.m.  
+Set up Skype and Skype for Business in preparation for a conference call with Eric. Spent most of the hour in the chat room with Ron and Reese brainstorming ideas for the project. We are leaning towards a machine learning project, but haven't decided on specifics
+
+4:00 p.m. - 5:00 p.m.  
+Conference call with Eric and the rest of the group on Skype. We discussed the major problems with machine learning, such as gathering and curating data. Eric said he would talk to some of his colleagues with experience with machine learning to see if they had any ideas that could reasonably be done in 3 months.
