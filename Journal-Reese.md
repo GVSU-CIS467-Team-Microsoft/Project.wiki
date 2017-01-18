@@ -16,3 +16,8 @@ Eric requested that the team answer the following questions, replied to email wi
 1:00pm - 2:00pm:
 Read the 90 page zenhub book
 
+3:00pm - 4:00pm
+Set up Skype for business for upcoming Skype call
+
+4:00pm - 5:00pm
+Engaged in skype chat with Eric Maino and other group members about our project, floated ideas around for possible problems to tackle, and discussed what common problems and hurdles arise when trying to do a deep learning project. 
