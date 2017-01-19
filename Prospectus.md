@@ -7,10 +7,9 @@ Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a se
 
 ### Growth Areas  
 
-The team still has a lot to learn about neural networks (anything else general enough to fit here?)
-All of us will be learning about how TensorFlow works and how to apply it to a dataset.  We assume we will
-be able to apply it to a general dataset as long as the dataset is consistent.
-Our sponsor (speaking from experience with his own teams) informed us at our initial meeting that the hardest part about machine learning is data procurement.  Therefore finding a decent dataset seems like a natural driver for the direction our startup will travel.
+The team still has a lot to learn about neural networks.  All of us will be learning about how TensorFlow works and how to apply it to a dataset.  We assume we will be able to apply it to a general dataset as long as the dataset is consistent.
+Our sponsor (speaking from experience with his own teams) informed us at our initial meeting that the hardest part about machine learning is data procurement.  Therefore finding a decent dataset seems like a natural driver for the direction our startup will travel.  Depending on the option we choose, we might need to learn a lot of biology, sign language.  One
+of our members is already well versed in music theory.
 
 ## Project Description  
 
@@ -31,12 +30,22 @@ Our sponsor (speaking from experience with his own teams) informed us at our ini
 * Determine the viability of this topic as a startup business.
 
 ### Project Backlog
-Have everyone read 'The Lean Startup'
+* Have everyone read 'The Lean Startup'.
+* Narrow down the best idea for a startup business.
+* Determine what problem or service we can apply machine learning to.
+* Determine if there is too much biology to learn for option 3 for a computer science major.
+* Determine the best platform for a mobile sign language translator.
+* Learn sign language or make best-friends with someone who already knows it.
+* Install TensorFlow.
+* Investigate Azure Machine Learning Library.
 
-Determine what problem or service we can apply machine learning to
-
-### Anticipated Platforms  
-Azure ML? TensorFlow?
+### Anticipated Platforms
+* Getting customer feedback early and often as per 'The Lean Startup'
+* Learning the TensorFlow library quickly.
+* Learning the Azure Machine Learning library quickly.
+* Learning sign language
+* Optimizing the image and video recognition for sign language.
+* Incorporating a publicly available speech recognition library into our project and learning how to use it.
 
 ### Ethical Considerations
 
