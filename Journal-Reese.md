@@ -21,3 +21,8 @@ Set up Skype for business for upcoming Skype call
 
 4:00pm - 5:00pm
 Engaged in skype chat with Eric Maino and other group members about our project, floated ideas around for possible problems to tackle, and discussed what common problems and hurdles arise when trying to do a deep learning project. 
+
+
+1/18/2017:
+8:00pm - 9:30pm
+Added information to prospectus and discussed some of the possible data sets that a neural network could work on, such as yeast genomes, music, or sign langauge.
