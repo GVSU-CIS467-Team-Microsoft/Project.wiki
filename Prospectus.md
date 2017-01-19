@@ -15,7 +15,19 @@ Our sponsor (speaking from experience with his own teams) informed us at our ini
 ## Project Description  
 
 ### Intended Features  
-???
+# Three possible startup products
+# Mobile Bi-Directional Sign Language Interpreter
+* Use machine learning to determine the quickest way to interpret sign language from video
+* Compress data and remotely retrieve solution to the problem requested. (Input sign language or input audio)
+
+# Music Transcriber
+* Produce a software product capable of transcribing any recording to notes playable by a sequencer or printable on sheet music
+* Employ an adjustable beat-detection algorithm to reduce over lapping of chord and note changes.
+
+
+# Machine learning applied to the genomes of microbes
+* Determine if something, something, something...
+
 
 ### Project Backlog
 Have everyone read 'The Lean Startup'
