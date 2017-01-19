@@ -43,3 +43,6 @@ starting work on trying to figure out what to do with ZenHub
 - 3:10pm tested out Skype on Chrome. Didn't work.  Switched Firefox.  Works fine.  Tested audio with Mark and Reese.
 Worked great.  Left it running on mute until 4pm or so.
 - 4:10pm - 5:05pm participated in Skype call with Eric from Microsoft
+
+1/18/17
+- 7:15pm started work on prospectus
