@@ -3,8 +3,7 @@
 ## Team Description  
 
 ### Technical Strengths  
-Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a senior with experience in C, C++, and Java. He is comfortable in both Windows and Linux, and has taken all required courses for the CS major. He is also taking AI and Data Mining as electives this term. Ron's familiar with C++, Java, Lisp, Prolog, Fortran, Ruby, PHP, Javascript, and HTML.  Ron emphasizes C++ with applications to high-performance computing and graph theory, including Cuda parallel processing and OpenMPI.  Ron's familiar with AI concepts(per the GVSU AI course) and remote access to databases via AJAX(per the GVSU Web Apps course).
-(Need summaries for and Reese) While(ReeseSummary==NULL) { Sleep(1);}
+Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a senior with experience in C, C++, and Java. He is comfortable in both Windows and Linux, and has taken all required courses for the CS major. He is also taking AI and Data Mining as electives this term. Ron's familiar with C++, Java, Lisp, Prolog, Fortran, Ruby, PHP, Javascript, and HTML.  Ron emphasizes C++ with applications to high-performance computing and graph theory, including Cuda parallel processing and OpenMPI.  Ron's familiar with AI concepts(per the GVSU AI course) and remote access to databases via AJAX(per the GVSU Web Apps course). Reese is also a senior with experience in C, C++, Java, Ruby, C#, Lisp, Javascript, and HTML. He has experience in .NET programming which means he often works in Windows, but feels more at home in Linux or OSX. Although Reese has no AI classes he has learned some of the concepts behind it and has taken Data Mining courses which cover some of the theories.
 
 ### Growth Areas  
 
