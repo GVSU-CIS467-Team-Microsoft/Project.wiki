@@ -8,8 +8,7 @@ Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a se
 ### Growth Areas  
 
 The team still has a lot to learn about neural networks.  All of us will be learning about how TensorFlow works and how to apply it to a dataset.  We assume we will be able to apply it to a general dataset as long as the dataset is consistent.
-Our sponsor (speaking from experience with his own teams) informed us at our initial meeting that the hardest part about machine learning is data procurement.  Therefore finding a decent dataset seems like a natural driver for the direction our startup will travel.  Depending on the option we choose, we might need to learn a lot of biology, sign language.  One
-of our members is already well versed in music theory.
+Our sponsor (speaking from experience with his own teams) informed us at our initial meeting that the hardest part about machine learning is data procurement.  Therefore finding a decent dataset seems like a natural driver for the direction our startup will travel.  Depending on the option we choose, we might need to learn a lot of biology and/or sign language.  One of our members is already well versed in music theory.
 
 ## Project Description  
 
@@ -63,4 +62,4 @@ of our members is already well versed in music theory.
 
 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
-These 8 were chosen after considering the variety of skills and knowledge the team had (5.04, 8.04), the large scope of the project (3.02, 1.03), and the need to acquire large sets of data that may contain sensitive information (3.13, 6.06, 3.14). Rule 7.04 was picked knowing that the team will have to read and use each others code and interact in an appropriate manner. 
+The above 8 were chosen after considering the variety of skills and knowledge the team has (5.04, 8.04), the large scope of the project (3.02, 1.03), and the need to acquire large sets of data that may contain sensitive information (3.13, 6.06, 3.14). Rule 7.04 was picked knowing that the team will have to read and use each others code and interact in an appropriate manner. 
