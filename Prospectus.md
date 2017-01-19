@@ -7,7 +7,10 @@ Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a se
 
 ### Growth Areas  
 
-The team still has a lot to learn about neural networks (anything else general enough to fit here?) 
+The team still has a lot to learn about neural networks (anything else general enough to fit here?)
+All of us will be learning about how TensorFlow and how to apply it to a dataset.  We assume we will
+be able to apply it to a general dataset as long as the dataset is consistent.
+
 ## Project Description  
 
 ### Intended Features  
