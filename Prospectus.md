@@ -40,12 +40,10 @@ of our members is already well versed in music theory.
 * Investigate Azure Machine Learning Library.
 
 ### Anticipated Platforms
-* Getting customer feedback early and often as per 'The Lean Startup'
-* Learning the TensorFlow library quickly.
-* Learning the Azure Machine Learning library quickly.
-* Learning sign language
-* Optimizing the image and video recognition for sign language.
-* Incorporating a publicly available speech recognition library into our project and learning how to use it.
+* Azure ML
+* Android
+* Windows Mobile
+* For option 2: Windows, Mac, and Linux.
 
 ### Ethical Considerations
 
