@@ -12,6 +12,10 @@ Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a se
 ### Intended Features  
 ???
 
+### Project Backlog
+Have everyone read 'The Lean Startup'
+Determine what problem or service we can apply machine learning to
+
 ### Anticipated Platforms  
 Azure ML? TensorFlow?
 
