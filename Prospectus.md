@@ -42,3 +42,5 @@ Azure ML? TensorFlow?
 6.06. Obey all laws governing their work, unless, in exceptional circumstances, such compliance is inconsistent with the public interest.
 
 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
+These 8 were chosen after considering the variety of skills and knowledge the team had (5.04, 8.04), the large scope of the project (3.02, 1.03), and the need to acquire large sets of data that may contain sensitive information (3.13, 6.06,3.14). Rule 7.04 was picked knowing that the team will have to read and use each others code and interact in an appropriate manner. 
