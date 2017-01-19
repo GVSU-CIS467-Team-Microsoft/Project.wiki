@@ -25,9 +25,10 @@ Our sponsor (speaking from experience with his own teams) informed us at our ini
 * Employ an adjustable beat-detection algorithm to reduce over lapping of chord and note changes.
 
 
-#### Machine learning applied to the genomes of microbes
-* Determine if something, something, something...
-
+#### Explore the idea of applying machine learning to the genomes of animals or microbes. (not people)
+* Determine if machine learning can be better applied to correlate genes with traits or diseases.
+* Determine what animals are more susceptible to particular diseases.
+* Determine the viability of this topic as a startup business.
 
 ### Project Backlog
 Have everyone read 'The Lean Startup'
