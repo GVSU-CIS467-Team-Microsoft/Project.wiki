@@ -1,34 +1,34 @@
-1/10/2017  
+## 1/10/2017  
 Met with the group in class and said that we should all post our schedules on Slack so as to come up with a time to call Eric on Skype. Posted my schedule to the team Slack channel.
 
-1/11/2017  
+## 1/11/2017  
 Emailed Reese to ask him about his schedule, as he had not responded in Slack.
 
-1/12/2017  
+## 1/12/2017  
 Discussed schedules on Slack in order to come up with a time to call Eric on Skype. Told Ron what Reese's schedule was from the email he sent me the previous night. Ron sent an email to Eric to set up the Skype call.
 
-1/13/2017  
+## 1/13/2017  
 
-10:58 a.m.  
+### 10:58 a.m.  
 Responded to Ron's email confirming a Skype call with our corporate contact, Eric, and the rest of the group for Monday at 4:00 p.m.
 
-1:00 p.m. - 1:45 p.m.  
+### 1:00 p.m. - 1:45 p.m.  
 Joined GitHub organization created by Ron. Created a repository to be used for the project and created a wiki page for my journal. Installed ZenHub for Firefox on my home computer. As of now, I'm am unsure what to more do with it. I'm not entirely sure if this is how the journals are supposed to be done, as Ron created a separate repository for his own journals. Asked him about it on Slack. Created my journal and added everything up to this point.  
 
-1/14/2017  
+## 1/14/2017  
 
-4:15 p.m. - 4:45 p.m.  
+### 4:15 p.m. - 4:45 p.m.  
 Composed a rather long email introducing myself, my interests, skills, etc. to the group in response to Ron's intro.  
 
-1/16/2017  
+## 1/16/2017  
 
-3:00 p.m. - 4:00 p.m.  
+### 3:00 p.m. - 4:00 p.m.  
 Set up Skype and Skype for Business in preparation for a conference call with Eric. Spent most of the hour in the chat room with Ron and Reese brainstorming ideas for the project. We are leaning towards a machine learning project, but haven't decided on specifics
 
-4:00 p.m. - 5:00 p.m.  
+### 4:00 p.m. - 5:00 p.m.  
 Conference call with Eric and the rest of the group on Skype. We discussed the major problems with machine learning, such as gathering and curating data. Eric said he would talk to some of his colleagues with experience with machine learning to see if they had any ideas that could reasonably be done in 3 months.  
 
-1/18/2017  
+## 1/18/2017  
 
-6:00 p.m. - 10:00 p.m.  
+### 6:00 p.m. - 10:00 p.m.  
 Worked on our prospectus document remotely, communicating over Slack with the group. We did a lot of brainstorming, as we are still not certain what we are doing for the project. Ron and Reese are pushing machine learning project ideas. I'm willing to try it, but I know absolutely nothing about it. I expressed my concerns that all of the proposed ideas were not feasible with our skill level and time constraints.
