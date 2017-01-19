@@ -27,4 +27,18 @@ Azure ML? TensorFlow?
 
 ### Ethical Considerations
 
-Our team has to be careful when gathering large data sets, much of the data we will use will not be procured by us, so getting the rights to it and ensuring that we do not violate anyone's privacy could potentially be a hurdle. (this depends on what we choose)
+3.14. Maintain the integrity of data, being sensitive to outdated or flawed occurrences.
+
+1.03. Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.
+
+8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+
+5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
+
+3.13. Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized.
+
+7.04. Review the work of others in an objective, candid, and properly-documented way.
+
+6.06. Obey all laws governing their work, unless, in exceptional circumstances, such compliance is inconsistent with the public interest.
+
+3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
