@@ -26,4 +26,9 @@ Composed a rather long email introducing myself, my interests, skills, etc. to t
 Set up Skype and Skype for Business in preparation for a conference call with Eric. Spent most of the hour in the chat room with Ron and Reese brainstorming ideas for the project. We are leaning towards a machine learning project, but haven't decided on specifics
 
 4:00 p.m. - 5:00 p.m.  
-Conference call with Eric and the rest of the group on Skype. We discussed the major problems with machine learning, such as gathering and curating data. Eric said he would talk to some of his colleagues with experience with machine learning to see if they had any ideas that could reasonably be done in 3 months.
+Conference call with Eric and the rest of the group on Skype. We discussed the major problems with machine learning, such as gathering and curating data. Eric said he would talk to some of his colleagues with experience with machine learning to see if they had any ideas that could reasonably be done in 3 months.  
+
+1/18/2017  
+
+6:00 p.m. - 10:00 p.m.  
+Worked on our prospectus document remotely, communicating over Slack with the group. We did a lot of brainstorming, as we are still not certain what we are doing for the project. Ron and Reese are pushing machine learning project ideas. I'm willing to try it, but I know absolutely nothing about it. I expressed my concerns that all of the proposed ideas were not feasible with our skill level and time constraints.
