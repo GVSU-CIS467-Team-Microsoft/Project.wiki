@@ -3,7 +3,8 @@
 ## Team Description  
 
 ### Technical Strengths  
-Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a senior with experience in C, C++, and Java. He is comfortable in both Windows and Linux, and has taken all required courses for the CS major. He is also taking AI and Data Mining as electives this term. (Need summaries for Ron and Reese)
+Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a senior with experience in C, C++, and Java. He is comfortable in both Windows and Linux, and has taken all required courses for the CS major. He is also taking AI and Data Mining as electives this term. Ron's familiar with C++, Java, Lisp, Prolog, Fortran, Ruby, PHP, Javascript, and HTML.  Ron emphasizes C++ with applications to high-performance computing and graph theory, including Cuda parallel processing and OpenMPI.  Ron's familiar with AI concepts and remote access to databases via AJAX.
+(Need summaries for and Reese)
 
 ### Growth Areas  
 
