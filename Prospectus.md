@@ -10,6 +10,7 @@ Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a se
 The team still has a lot to learn about neural networks (anything else general enough to fit here?)
 All of us will be learning about how TensorFlow works and how to apply it to a dataset.  We assume we will
 be able to apply it to a general dataset as long as the dataset is consistent.
+Our sponsor (speaking from experience with his own teams) informed us at our initial meeting that the hardest part about machine learning is data procurement.  Therefore finding a decent dataset seems like a natural driver for the direction our startup will travel.
 
 ## Project Description  
 
