@@ -7,6 +7,7 @@ Our team members are Mark Jannenga, Ron Patrick, and Reese De Wind. Mark is a se
 
 ### Growth Areas  
 
+The team still has a lot to learn about neural networks (anything else general enough to fit here?) 
 ## Project Description  
 
 ### Intended Features  
@@ -21,3 +22,5 @@ Determine what problem or service we can apply machine learning to
 Azure ML? TensorFlow?
 
 ### Ethical Considerations
+
+Our team has to be careful when gathering large data sets, much of the data we will use will not be procured by us, so getting the rights to it and ensuring that we do not violate anyone's privacy could potentially be a hurdle. (this depends on what we choose)
