@@ -45,4 +45,5 @@ Worked great.  Left it running on mute until 4pm or so.
 - 4:10pm - 5:05pm participated in Skype call with Eric from Microsoft
 
 1/18/17
-- 7:15pm started work on prospectus
+- 7:15pm started work on prospectus while speaking with group members on Slack
+-
