@@ -35,5 +35,5 @@ Worked on our prospectus document remotely, communicating over Slack with the gr
 
 ## 1/20/2017  
 
-### 2:00 p.m. - 2:35 p.m.  
+### 2:00 p.m. - 2:45 p.m.  
 Completed git bootcamp and uploaded screenshot to the GitHub repository.
