@@ -31,4 +31,9 @@ Conference call with Eric and the rest of the group on Skype. We discussed the m
 ## 1/18/2017  
 
 ### 6:00 p.m. - 10:00 p.m.  
-Worked on our prospectus document remotely, communicating over Slack with the group. We did a lot of brainstorming, as we are still not certain what we are doing for the project. Ron and Reese are pushing machine learning project ideas. I'm willing to try it, but I know absolutely nothing about it. I expressed my concerns that all of the proposed ideas were not feasible with our skill level and time constraints.
+Worked on our prospectus document remotely, communicating over Slack with the group. We did a lot of brainstorming, as we are still not certain what we are doing for the project. Ron and Reese are pushing machine learning project ideas. I'm willing to try it, but I know absolutely nothing about it. I expressed my concerns that all of the proposed ideas were not feasible with our skill level and time constraints.  
+
+## 1/20/2017  
+
+### 2:00 p.m. - 2:35 p.m.  
+Completed git bootcamp and uploaded screenshot to the GitHub repository.
