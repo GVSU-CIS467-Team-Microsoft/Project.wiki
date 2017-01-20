@@ -45,5 +45,8 @@ Worked great.  Left it running on mute until 4pm or so.
 - 4:10pm - 5:05pm participated in Skype call with Eric from Microsoft
 
 1/18/17
-- 7:15pm started work on prospectus while speaking with group members on Slack
--
+- 7:15pm started work on prospectus while speaking with group members on Slack.  Also brainstorming ideas with the group.
+- 10:35pm Compeleted prospectus with group
+
+1/20/17
+- 11:38am Doing just general work.  Trying to pull this together.  Working on ideas.  Needed to keep track of accumulated time spent on project.  I'll need to go back add it all up.
