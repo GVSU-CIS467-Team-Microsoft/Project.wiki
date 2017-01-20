@@ -1,3 +1,0 @@
-##### Prospectus
-
-[Prospectus](http://)
