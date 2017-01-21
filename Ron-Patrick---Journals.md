@@ -51,3 +51,7 @@ Worked great.  Left it running on mute until 4pm or so.
 1/20/17
 - 11:38am Doing just general work.  Trying to pull this together.  Working on ideas.  Needed to keep track of accumulated time spent on project.  I'll need to go back add it all up.
 - 12:15pm Sidetracked
+
+1/21/17
+- 3:14pm Working on ideas.  Simplifying the machine learning part and looking at how to apply it to something useful.
+I might read some of the book later.
