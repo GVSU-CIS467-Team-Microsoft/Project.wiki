@@ -68,3 +68,4 @@ I might read some of the book later.
 1/23/17
 - 9:50pm totaled time spent working on this ----- total so far 10h47m
 - 10:08pm Going to understand the machine learning a little better.  That should open options for ideas to make some kind of product.
+(total time 11h03m)
