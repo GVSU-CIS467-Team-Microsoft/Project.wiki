@@ -20,6 +20,8 @@ I'm about ready to do more work on setting this up.  Going to see if I can add D
 
 Contacted Mark to add two 'busy' blocks to our combined schedules as Professor Trefftz wants me to sit in on their bi-weekly research activities meeting with Professor Kurmas, and Professor Scripps.
 
+(About two hours here.)
+
 1/13/17 6:48pm 
 starting work on trying to figure out what to do with ZenHub
 - 6:55pm Alright, now I have ZenHub for chrome.
@@ -29,29 +31,39 @@ starting work on trying to figure out what to do with ZenHub
 - 7:40pm I think that'll work for a product backlog.  Just create an issue in the issues tab and then it can be prioritized in the boards tab simply by dragging it up or down.
 - 7:43pm Going to construct an intro email to send everyone with said items.
 - 8:21pm Long-winded intro email constructed and sent to everyone on the team.
+(block of about an hour and a half)(total 3.5 hours)
 
 1/14/17
 - 11:51am Going to read some more of The Lean Startup
 - 12:41pm Read about 20 pages
 - 1:10pm Continued reading through Microsoft Code Stories for more ideas.
 - 1:43pm Read them all.  Except for the ones dealing with machine learning, none of them sound like they're in my wheelhouse.  The rest of them are about some kind of web interface fixer-upper.  Transferring data from one cloud to another?  Predicting hypoglycemic events for diabetic patients sounds useful.  How do I get my own idea from something like that?
+(block of about 2 hours)(total 5.5 hours)
 
 - 7:10pm started bootcamp-git
 - 8:39pm finished bootcamp-git
+(block of about 1.5 hours)(total 7 hours)
 
 1/16/17
 - 3:10pm tested out Skype on Chrome. Didn't work.  Switched Firefox.  Works fine.  Tested audio with Mark and Reese.
 Worked great.  Left it running on mute until 4pm or so.
 - 4:10pm - 5:05pm participated in Skype call with Eric from Microsoft
+(block of 2 hours)(total 9 hours)
 
 1/18/17
 - 7:15pm started work on prospectus while speaking with group members on Slack.  Also brainstorming ideas with the group.
-- 10:35pm Compeleted prospectus with group
+- 10:35pm Completed prospectus with group
+(block of 3 hours 20 min)(total 10h20m)
 
 1/20/17
 - 11:38am Doing just general work.  Trying to pull this together.  Working on ideas.  Needed to keep track of accumulated time spent on project.  I'll need to go back add it all up.
 - 12:15pm Sidetracked
+(block of 27 min)(total 10h47m)
 
 1/21/17
 - 3:14pm Working on ideas.  Simplifying the machine learning part and looking at how to apply it to something useful.
 I might read some of the book later.
+- 3:14 sidetracked
+
+1/23/17
+- 9:50pm totaled time spent working on this ----- total so far 10h47m
