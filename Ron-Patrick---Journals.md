@@ -73,3 +73,4 @@ I might read some of the book later.
 1/27/17
 - 9:45pm  Been sick for about six days.  Able to do work now without being consumed by coughing fits.  Got message from Eric with suggestions.  Our team discussed and liked the Data Science Bowl competition on Kaggle.com
 - 10:05pm  Processing sign up requirements.
+- 10:20PM  Team formed on Kaggle.com  Now to get on to the feasibility requirements and/or machine learning kernels
