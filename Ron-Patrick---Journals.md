@@ -69,3 +69,7 @@ I might read some of the book later.
 - 9:50pm totaled time spent working on this ----- total so far 10h47m
 - 10:08pm Going to understand the machine learning a little better.  That should open options for ideas to make some kind of product.
 (total time 11h03m)
+
+1/27/17
+- 9:45pm  Been sick for about six days.  Able to do work now without being consumed by coughing fits.  Got message from Eric with suggestions.  Our team discussed and liked the Data Science Bowl competition on Kaggle.com
+- 10:05pm  Processing sign up requirements.
