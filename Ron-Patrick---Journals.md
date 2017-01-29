@@ -74,3 +74,7 @@ I might read some of the book later.
 - 9:45pm  Been sick for about six days.  Able to do work now without being consumed by coughing fits.  Got message from Eric with suggestions.  Our team discussed and liked the Data Science Bowl competition on Kaggle.com
 - 10:05pm  Processing sign up requirements.
 - 10:20PM  Team formed on Kaggle.com  Now to get on to the feasibility requirements and/or machine learning kernels
+(total time 11h18m)
+
+1/28/17
+- 12:10am Working on getting Kaggle.com initialized with our team.  Installing 'R' for windows.  Installing 'Python' for Windows.  Running tutorial script in R for Kaggle account setup.
