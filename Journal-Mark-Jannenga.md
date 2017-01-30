@@ -36,4 +36,19 @@ Worked on our prospectus document remotely, communicating over Slack with the gr
 ## 1/20/2017  
 
 ### 2:00 p.m. - 2:45 p.m.  
-Completed git bootcamp and uploaded screenshot to the GitHub repository.
+Completed git bootcamp and uploaded screenshot to the GitHub repository.  
+
+## 1/25/2017  
+
+### 10:00 p.m. - 12:00 a.m.  
+Discussed additional project ideas with Ron on Slack.  
+
+## 1/27/2017  
+
+### 9:30 p.m. - 10:30 p.m.  
+Discussed project ideas presented by Eric with the team. Finally settled on a Kaggle competition as our project. Read details about the competition adn requirements, signed up on Kaggle and created our team on Kaggle.  
+
+## 1/28/2017  
+
+### 6:30 p.m. - 6:35 p.m.  
+Added my thoughts to a discussion on Slack about what programming languages should be used. I have some experience with R and Python, which were possibilities.  
