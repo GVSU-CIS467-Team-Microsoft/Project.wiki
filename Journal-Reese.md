@@ -34,3 +34,6 @@ Studied linear regression and the minimum squared error.
 
 2:00pm - 3:00pm
 Learned about the math behind gradient descent for linear regression algorithms.
+
+4:00pm - 4:30pm
+Reviewed the python language in case it's used, seems quite similar to ruby with differing syntax.
