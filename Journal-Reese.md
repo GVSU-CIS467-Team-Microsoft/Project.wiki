@@ -28,7 +28,7 @@ Engaged in skype chat with Eric Maino and other group members about our project,
 Added information to prospectus and discussed some of the possible data sets that a neural network could work on, such as yeast genomes, music, or sign langauge.
 
 1/29/2017:
-1:00pm - 2:00pm:
+1:00pm - 2:00pm
 Studied linear regression and the minimum squared error.
-2:00pm - 3:00pm:
+2:00pm - 3:00pm
 Learned about the math behind gradient descent for linear regression algorithms.
