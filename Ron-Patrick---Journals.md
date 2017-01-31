@@ -78,3 +78,11 @@ I might read some of the book later.
 
 1/28/17
 - 12:10am Working on getting Kaggle.com initialized with our team.  Installing 'R' for windows.  Installing 'Python' for Windows.  Running tutorial script in R for Kaggle account setup.
+(total time 12h)
+
+1/30/17
+- 5:27pm starting work on our feasibility study
+- 7:46pm paused to work on Linear Algebra homework
+- 10:42pm started working again on this
+- 11:56pm ended working on presentation
+(total time 15h34m)
