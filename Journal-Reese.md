@@ -1,10 +1,10 @@
-1/11/2017: Sent an email to mark detailing my class and work schedule so that we could determine a decent time to talk to Eric via Skype.
+##1/11/2017: Sent an email to mark detailing my class and work schedule so that we could determine a decent time to talk to Eric via Skype.
 
-1/12/2017: Acquired the book 'Lean Startup' and began the first few chapters. 
+##1/12/2017: Acquired the book 'Lean Startup' and began the first few chapters. 
 
-1/13/2017: Discussed new times for Skype call with Eric, scheduled for Monday at 4pm.
+##1/13/2017: Discussed new times for Skype call with Eric, scheduled for Monday at 4pm.
 
-1/16/2017:
+##1/16/2017:
 Eric requested that the team answer the following questions, replied to email with my answers to them:
 - When do you graduate?
 - What is your post graduation plan?
@@ -23,11 +23,11 @@ Set up Skype for business for upcoming Skype call
 Engaged in skype chat with Eric Maino and other group members about our project, floated ideas around for possible problems to tackle, and discussed what common problems and hurdles arise when trying to do a deep learning project. 
 
 
-1/18/2017:
+##1/18/2017:
 8:00pm - 9:30pm
 Added information to prospectus and discussed some of the possible data sets that a neural network could work on, such as yeast genomes, music, or sign langauge.
 
-1/29/2017:
+##1/29/2017:
 
 1:00pm - 2:00pm
 Studied linear regression and the minimum squared error.
@@ -38,11 +38,11 @@ Learned about the math behind gradient descent for linear regression algorithms.
 4:00pm - 4:30pm
 Reviewed the python language, in case we end up using it. Python seems quite similar to ruby with differing syntax.
 
-#1/30/2017
+##1/30/2017
 8:00pm - 11:00pm
 Talked with group and worked on slides for the feasibility presentation
 
-#2/1/2017
+##2/1/2017
 8:00pm - 8:20pm
 installed Imebra, downloaded all the necessary files, built with cmake and ant, made sure libraries linked correctly with g++;
 
