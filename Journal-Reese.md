@@ -16,38 +16,38 @@ Eric requested that the team answer the following questions, replied to email wi
 - Are there any technologies that you are familiar with and would like to use?
 - Are there any technologies you'd like to try to learn this semester?
 
-1:00pm - 2:00pm:
+###1:00pm - 2:00pm:
 Read the 90 page zenhub book
 
-3:00pm - 4:00pm
+###3:00pm - 4:00pm
 Set up Skype for business for upcoming Skype call
 
-4:00pm - 5:00pm
+###4:00pm - 5:00pm
 Engaged in skype chat with Eric Maino and other group members about our project, floated ideas around for possible problems to tackle, and discussed what common problems and hurdles arise when trying to do a deep learning project. 
 
 
 ##1/18/2017:
-8:00pm - 9:30pm
+###8:00pm - 9:30pm
 Added information to prospectus and discussed some of the possible data sets that a neural network could work on, such as yeast genomes, music, or sign langauge.
 
 ##1/29/2017:
 
-1:00pm - 2:00pm
+###1:00pm - 2:00pm
 Studied linear regression and the minimum squared error.
 
-2:00pm - 3:00pm
+###2:00pm - 3:00pm
 Learned about the math behind gradient descent for linear regression algorithms.
 
-4:00pm - 4:30pm
+###4:00pm - 4:30pm
 Reviewed the python language, in case we end up using it. Python seems quite similar to ruby with differing syntax.
 
 ##1/30/2017
-8:00pm - 11:00pm
+###8:00pm - 11:00pm
 Talked with group and worked on slides for the feasibility presentation
 
 ##2/1/2017
-8:00pm - 8:20pm
+###8:00pm - 8:20pm
 installed Imebra, downloaded all the necessary files, built with cmake and ant, made sure libraries linked correctly with g++;
 
-8:20pm - 10:30pm:
+###8:20pm - 10:30pm:
 Created a small working example of pulling header and image data off a Dicom file
