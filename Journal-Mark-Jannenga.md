@@ -1,15 +1,19 @@
+## Running total: 17 hours, 55 minutes  
+
 ## 1/10/2017  
+~5 min  
 Met with the group in class and said that we should all post our schedules on Slack so as to come up with a time to call Eric on Skype. Posted my schedule to the team Slack channel.
 
 ## 1/11/2017  
+~5 min  
 Emailed Reese to ask him about his schedule, as he had not responded in Slack.
 
 ## 1/12/2017  
+~5 min  
 Discussed schedules on Slack in order to come up with a time to call Eric on Skype. Told Ron what Reese's schedule was from the email he sent me the previous night. Ron sent an email to Eric to set up the Skype call.
 
 ## 1/13/2017  
-
-### 10:58 a.m.  
+~5 min    
 Responded to Ron's email confirming a Skype call with our corporate contact, Eric, and the rest of the group for Monday at 4:00 p.m.
 
 ### 1:00 p.m. - 1:45 p.m.  
@@ -52,3 +56,8 @@ Discussed project ideas presented by Eric with the team. Finally settled on a Ka
 
 ### 6:30 p.m. - 6:35 p.m.  
 Added my thoughts to a discussion on Slack about what programming languages should be used. I have some experience with R and Python, which were possibilities.  
+
+## 1/30/2017  
+
+### 5:30 p.m. - 12:00 a.m.  
+Worked on the feasibility study with the group. Downloaded and attempted to run the sample code from the Kaggle page, but was unable to due to corrupted sample data which took several hours to download. Will need to re-download and attempt later. Did get all necessary libraries and environments installed and working, though.  
