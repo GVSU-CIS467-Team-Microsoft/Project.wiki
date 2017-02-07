@@ -86,3 +86,7 @@ I might read some of the book later.
 - 10:42pm started working again on this
 - 11:56pm ended working on presentation
 (total time 15h34m)
+
+2/7/17
+- 10:00am to 6pm worked on proof on concept version of neural network.  Downloaded MNIST small 'handwritten' number recognition dataset in order to test the neural net on something small.  Got the data structure for the neural net coded.  Able to read data (test data, training data, test labels, and training labels) into the program.  Figured out how to compile programs to run both OpenMPI and Cuda code at the same time.  Now we are able to use Cuda to speed up our processing. However, of all 68 computers I have access to at the school. Only Quattro has any Cuda cores.  I still have my laptop and my tower both have a good number of Cuda cores.  If I can set up my RSA keys to automatically log in to my house from EOS01 then I can include my own computers in the parallel processing of the training data.  I'll take a break and get back to it.
+(total time 23h34m) 
