@@ -94,3 +94,7 @@ I might read some of the book later.
 2/8/17
 - 5pm to 2:30am worked on the ANN.  Got forward propagation working.  Got neuralNet class able to construct a neural net with variable number of hidden layers and sizes (hidden layer matrix)  Got randomized bias weights for neurons and randomized connection weights working correctly.  Currently the neuralNet class only works with doubles.  May have to change it to floats later to conserve memory when we find out how large an ideal network we'll need to process Kaggle data set.
 (total time 33h04m)
+
+2/9/17
+- 8:30am-10:30am  Got the ANN up and running.  It's pretty slow on a small dataset.  The Cuda might come in handy right about now.  It's going to take some time to 'Cudify' the code.  Also doesn't seem to get any better accuracy than (100-4.5=) 95.5%
+(total time 35h4m)
