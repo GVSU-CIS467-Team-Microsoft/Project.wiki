@@ -98,3 +98,6 @@ I might read some of the book later.
 2/9/17
 - 8:30am-10:30am  Got the ANN up and running.  It's pretty slow on a small dataset.  The Cuda might come in handy right about now.  It's going to take some time to 'Cudify' the code.  Also doesn't seem to get any better accuracy than (100-4.5=) 95.5%
 (total time 35h4m)
+
+2/11/17 - 2/12/17  Spent nearly all of two days working on getting the ANN working.  The sequential versions works great.  It converges every single time with it's training and labels.  Most time spent was making it work with Cuda cores.  Doesn't work quite yet.  Might need to simplify the arrays in order to keep straight which numbers the equations are changing.  24 hours working on it is a modest estimate for this span.
+(total time 59h4m)
