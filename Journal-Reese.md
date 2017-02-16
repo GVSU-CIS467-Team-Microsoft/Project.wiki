@@ -52,3 +52,15 @@ installed Imebra, downloaded all the necessary files, built with cmake and ant, 
 
 ####8:20pm - 10:30pm:
 Created a small working example of pulling header and image data off a Dicom file
+
+##2/9/2017
+####9:00am - 11:00am
+Read through mark's neural network to try and get an understanding of how everything worked
+
+##2/12/2017
+####8:00pm - 9:30pm
+Continued reading the lean start up book
+
+##2/14/2017
+####7:30am - 10:0am
+Refreshed on gradient descent and implemented a simple gradient descent algorithm on two dimensional data
