@@ -1,3 +1,4 @@
+##Running Total: 17 Hours 30 Minutes
 #Pre-Sprint
 ##1/11/2017: 
 Sent an email to mark detailing my class and work schedule so that we could determine a decent time to talk to Eric via Skype.
