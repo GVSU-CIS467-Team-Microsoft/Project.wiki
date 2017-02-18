@@ -101,3 +101,8 @@ I might read some of the book later.
 
 2/11/17 - 2/12/17  Spent nearly all of two days working on getting the ANN working.  The sequential versions works great.  It converges every single time with it's training and labels.  Most time spent was making it work with Cuda cores.  Doesn't work quite yet.  Might need to simplify the arrays in order to keep straight which numbers the equations are changing.  24 hours working on it is a modest estimate for this span.
 (total time 59h4m)
+
+2/17/17 Worked about fours hours studying the algorithms.  Didn't do much coding, just trying to understand what's going on with the gradient descent.
+(total time 63h4m)
+
+2/18/17 3:30pm Working on re-working the code with a better algorithm(even thought the first one works just fine)  Gradient Descent seems like a better way to get pass local minima that occurs in ANNs rather than trying to use a 'Momentum' variable and power past potential local minima.
