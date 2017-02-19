@@ -105,4 +105,6 @@ I might read some of the book later.
 2/17/17 Worked about fours hours studying the algorithms.  Didn't do much coding, just trying to understand what's going on with the gradient descent.
 (total time 63h4m)
 
-2/18/17 3:30pm Working on re-working the code with a better algorithm(even thought the first one works just fine)  Gradient Descent seems like a better way to get pass local minima that occurs in ANNs rather than trying to use a 'Momentum' variable and power past potential local minima.
+2/18/17 3:30pm-6am Working on re-working the code with a better algorithm(even thought the first one works just fine)  Gradient Descent seems like a better way to get past local minima that occur in ANNs rather than trying to use a 'Momentum' variable and power past potential local minima. ----got gradient descent working with my own equations.  Working to make a Cuda version.  Cuda version still not working.  It wasn't for lack of effort.
+---until 2/19/17 6am
+(total time 77h34m)
