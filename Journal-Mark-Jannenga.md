@@ -1,4 +1,4 @@
-## Running total: 17 hours, 55 minutes  
+## Running total: 24 hours, 55 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -61,3 +61,8 @@ Added my thoughts to a discussion on Slack about what programming languages shou
 
 ### 5:30 p.m. - 12:00 a.m.  
 Worked on the feasibility study with the group. Downloaded and attempted to run the sample code from the Kaggle page, but was unable to due to corrupted sample data which took several hours to download. Will need to re-download and attempt later. Did get all necessary libraries and environments installed and working, though.  
+
+## 2/18/2017  
+
+### 3:30 p.m. - 10:30 p.m.  
+Downloaded, installed, and configured the necessary libraries and tools to run the ANN that Ron created: OpenMPI and nvcc. Also configured and installed the open source library Imebra to work with DICOM files. Compiled and ran the Imebra example that Reese created. Compiled and ran Ron's ANN. Read through some articles linked by Ron in the Slack channel about Artificial Neural Networks and attempted to step through the code to understand how it works. Set up all the libraries mentioned above on my laptop as well, as it has two nVidia 750M graphics cards that support Compute Capabilities 3.0, a requirement for the cuDNN library from nVidia that Ron wanted to try to use. Discovered that the provided password for the 66+ gig compressed archive containing the full Kaggle data set does not work. I am currently re-downloading the data set, and will try again in the morning.
