@@ -1,4 +1,4 @@
-## Running total: 24 hours, 55 minutes  
+## Running total: 27 hours, 25 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -65,4 +65,9 @@ Worked on the feasibility study with the group. Downloaded and attempted to run 
 ## 2/18/2017  
 
 ### 3:30 p.m. - 10:30 p.m.  
-Downloaded, installed, and configured the necessary libraries and tools to run the ANN that Ron created: OpenMPI and nvcc. Also configured and installed the open source library Imebra to work with DICOM files. Compiled and ran the Imebra example that Reese created. Compiled and ran Ron's ANN. Read through some articles linked by Ron in the Slack channel about Artificial Neural Networks and attempted to step through the code to understand how it works. Set up all the libraries mentioned above on my laptop as well, as it has two nVidia 750M graphics cards that support Compute Capabilities 3.0, a requirement for the cuDNN library from nVidia that Ron wanted to try to use. Discovered that the provided password for the 66+ gig compressed archive containing the full Kaggle data set does not work. I am currently re-downloading the data set, and will try again in the morning.
+Downloaded, installed, and configured the necessary libraries and tools to run the ANN that Ron created: OpenMPI and nvcc. Also configured and installed the open source library Imebra to work with DICOM files. Compiled and ran the Imebra example that Reese created. Compiled and ran Ron's ANN. Read through some articles linked by Ron in the Slack channel about Artificial Neural Networks and attempted to step through the code to understand how it works. Set up all the libraries mentioned above on my laptop as well, as it has two nVidia 750M graphics cards that support Compute Capabilities 3.0, a requirement for the cuDNN library from nVidia that Ron wanted to try to use. Discovered that the provided password for the 66+ gig compressed archive containing the full Kaggle data set does not work. I am currently re-downloading the data set, and will try again in the morning.  
+
+## 2/19/2017  
+
+### 4:00 p.m. - 6:30 p.m.  
+Was finally able to get the data successfully extracted. Turns out there was an issue with 7zip on Linux, so I had to extract it in Windows. I wasn't able to do much while waiting for it to extract aside from talk with Ron on Slack, since I needed to be in Linux to work. Extraction took about an hour and a half. Once that was finally done I spent about a litte more than an hour writing a bash script that separates the testing set and the training set.
