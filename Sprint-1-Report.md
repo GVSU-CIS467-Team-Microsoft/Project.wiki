@@ -13,7 +13,7 @@ The algorithms involved in back-propagation are not trivial ones.  It took a whi
 
 After we found that the Cuda version does actually give us a large speedup, it looks like we will be able to use this code as a viable device to process Kaggle data to make a respectable entry into the competition.  
 
-We then ran the code on a more complex problem.  The MNIST data set for recognizing handwritten digits is well known as the “Hello, World” of machine learning.  We are currently able to make significant progress on this problem quickly.  This is encouraging.  We did not even use any image reducing our image processing algorithms, we simply plugged in each pixel of the 28x28 images as an input node to our neural network a told the computer to figure it out.  It works really great and it is fast.
+We then ran the code on a more complex problem.  The MNIST data set for recognizing handwritten digits is well known as the “Hello, World” of machine learning.  We are currently able to make significant progress on this problem quickly.  This is encouraging.  We did not even use any image reducing or image processing algorithms, we simply plugged in each pixel of the 28x28 images as an input node to our neural network a told the computer to figure it out.  It works really great and it is fast.
 
 ## Problems Encountered
 
