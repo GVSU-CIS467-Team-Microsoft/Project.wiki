@@ -109,4 +109,6 @@ I might read some of the book later.
 ---until 2/19/17 6am
 (total time 77h34m)
 
-2/19/17 2pm Eight hours of sleep. Fine.  Going to see if we can't integrate the DICOM file reading code into this thing.
+2/19/17 2pm Eight hours of sleep. Fine.  Going to see if we can't integrate the DICOM file reading code into this thing.  Done.  Going to work on Cudifying the ANN a little better.  Done.  Got sequential version running better.  Got the Cuda version working really great!  I'm excited. Got the sprint report done with Mark as well as the 'sprint1' commit and our milestones and issues better managed now that we work better with Zenhub.  
+Cuda version can now tackle the MNIST dataset with ease.  Time now is 5:15am.  Worked on this all day as soon as I woke up.  That's probably not a good idea.
+(total time 92h49m)
