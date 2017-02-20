@@ -1,4 +1,4 @@
-## Running total: 27 hours, 25 minutes  
+## Running total: 37 hours, 40 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -70,4 +70,7 @@ Downloaded, installed, and configured the necessary libraries and tools to run t
 ## 2/19/2017  
 
 ### 4:00 p.m. - 6:30 p.m.  
-Was finally able to get the data successfully extracted. Turns out there was an issue with 7zip on Linux, so I had to extract it in Windows. I wasn't able to do much while waiting for it to extract aside from talk with Ron on Slack, since I needed to be in Linux to work. Extraction took about an hour and a half. Once that was finally done I spent about a litte more than an hour writing a bash script that separates the testing set and the training set.
+Was finally able to get the data successfully extracted. Turns out there was an issue with 7zip on Linux, so I had to extract it in Windows. I wasn't able to do much while waiting for it to extract aside from talk with Ron on Slack, since I needed to be in Linux to work. Extraction took about an hour and a half. Once that was finally done I spent about a litte more than an hour writing a bash script that separates the testing set and the training set.  
+
+### 7:00 p.m. - 5:15 a.m.
+Started work on a new branch to create a feature vector for a DICOM image file. Did some research into different methods of pre-processing the data. Unfortunately every example I could find was in Python, I'll have to talk to the group about maybe doing a little bit of Python work. Worked with Ron to get our GitHub issues and milestones set up the way they should have been a while ago. Ron and I wrote the sprint 1 report collaboratively on a Google doc, then I copied it into the wiki. Extensive Slack communication throughout the night.
