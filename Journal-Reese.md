@@ -1,4 +1,4 @@
-##Running Total: 17 Hours 30 Minutes
+##Running Total: 18 Hours 30 Minutes
 #Pre-Sprint
 ##1/11/2017: 
 Sent an email to mark detailing my class and work schedule so that we could determine a decent time to talk to Eric via Skype.
@@ -65,3 +65,7 @@ Continued reading the lean start up book
 ##2/14/2017
 ####7:30am - 10:0am
 Refreshed on gradient descent and implemented a simple gradient descent algorithm on two dimensional data
+
+##2/20/2017
+####6:00pm - 7:00pm
+Review methods of turning pixelized data into a feature vector, started reading the data bowl tutorial.
