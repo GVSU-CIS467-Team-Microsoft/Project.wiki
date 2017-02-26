@@ -1,4 +1,4 @@
-##Running Total: 18 Hours 30 Minutes
+##Running Total: 22 Hours 30 Minutes
 #Pre-Sprint
 ##1/11/2017: 
 Sent an email to mark detailing my class and work schedule so that we could determine a decent time to talk to Eric via Skype.
@@ -69,3 +69,11 @@ Refreshed on gradient descent and implemented a simple gradient descent algorith
 ##2/20/2017
 ####6:00pm - 7:00pm
 Review methods of turning pixelized data into a feature vector, started reading the data bowl tutorial.
+
+#2/22/2017
+####10:00am - 11:30am
+worked on presentation for the next day
+
+#2/26/2017
+####11:00am - 1:30pm
+Followed a preprocessing tutorial over visual information, got the sample data set extracted locally, and installed necessary libraries including python3/pip3. Successfully extracted DICOM file information into 3d visualization of different tissues.
