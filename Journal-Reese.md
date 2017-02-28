@@ -1,4 +1,4 @@
-##Running Total: 22 Hours 30 Minutes
+##Running Total: 27 Hours 10 Minutes
 #Pre-Sprint
 ##1/11/2017: 
 Sent an email to mark detailing my class and work schedule so that we could determine a decent time to talk to Eric via Skype.
@@ -77,3 +77,9 @@ worked on presentation for the next day
 #2/26/2017
 ####11:00am - 1:30pm
 Followed a preprocessing tutorial over visual information, got the sample data set extracted locally, and installed necessary libraries including python3/pip3. Successfully extracted DICOM file information into 3d visualization of different tissues.
+####1:30pm - 3:00pm
+looked up different object serializers such as json and hdf5 to see if it would be easy to use a library to write array data to file in python and read back. Nothing seemed very useful
+
+#2/28/2017
+####10:00am - 1:10pm
+created a method in python to loop over every patients data and write the preprocessed information into a file with a custom structure. Created another python function to read it back in for testing, and then created a c++ function based off of it to read the data into a 3 dimensional vector so it can be used by ANN or further processed in some way.
