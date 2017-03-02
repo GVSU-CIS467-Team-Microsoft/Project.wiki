@@ -1,4 +1,4 @@
-##Running Total: 27 Hours 10 Minutes
+##Running Total: 29 Hours 40 Minutes
 #Pre-Sprint
 ##1/11/2017: 
 Sent an email to mark detailing my class and work schedule so that we could determine a decent time to talk to Eric via Skype.
@@ -83,3 +83,7 @@ looked up different object serializers such as json and hdf5 to see if it would 
 #2/28/2017
 ####10:00am - 1:10pm
 created a method in python to loop over every patients data and write the preprocessed information into a file with a custom structure. Created another python function to read it back in for testing, and then created a c++ function based off of it to read the data into a 3 dimensional vector so it can be used by ANN or further processed in some way.
+
+#3/02/2017
+####10:00am - 12:30am
+Trying to figure out how to reshape all images to the exact same size without too much distortion, looked into b-splines cubic, linear and other transformation techniques to see if any of them might be a good candidate. Also looked at the tutorial further to understand it better, including things such an zoom interpolation, marching_cubes, and the techniques employed to separate lungs out from other tisssue.
