@@ -116,4 +116,5 @@ Cuda version can now tackle the MNIST dataset with ease.  Time now is 5:15am.  W
 2/24/17 - 2/28/17  Worked all weekend, Monday, and this morning on making the ANN parallel with cuBLAS (Cuda basic linear algebra library) ANN works much faster.  Now works by multiplying matrices of batches of pictures in a giant chain.  Batch size, setSize, learning rate, and the hidden layer matrix can all be specified by command-line.  Tinkered with changing the learning rate as the ANN get closer to getting all of the predictions correct in order to introduce subtlety.  Didn't like it.  My GPU was already fried, but I was using it via ssh from my other computer.  Now I think it's beginning to not even work remotely, because sometimes the ANN will just spit out '-nan's and won't learning anything more.  I have to stop, wait a few minutes and start the program again.  So for three days straight I spent every waking hour on this project.  Plus about six hours on Friday.
 (total time 134h49m)
 
-3/3/17 - 11:00am work in progess
+3/3/17 - 11:00am work in progess.  Worked until 11:40pm to get ANN working better.
+(total time 147h30m)
