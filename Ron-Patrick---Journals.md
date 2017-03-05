@@ -119,3 +119,5 @@ Cuda version can now tackle the MNIST dataset with ease.  Time now is 5:15am.  W
 3/3/17 - 11:00am work in progess.  Worked until 11:40pm to get ANN working better.
 (total time 147h30m)
 3/4/17 - started work this morning about 7:30am.  It'll be ongoing today.
+3/4/17 - It's 9:50pm  Time to give it a rest.(14hours)
+(total time 161h 30m)
