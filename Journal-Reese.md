@@ -7,10 +7,10 @@ Sent an email to mark detailing my class and work schedule so that we could dete
 ## 1/12/2017: 
 Acquired the book 'Lean Startup' and began the first few chapters. 
 
-##1/13/2017: 
+## 1/13/2017: 
 Discussed new times for Skype call with Eric, scheduled for Monday at 4pm.
 
-##1/16/2017:
+## 1/16/2017:
 Eric requested that the team answer the following questions, replied to email with my answers to them:
 - When do you graduate?
 - What is your post graduation plan?
@@ -19,72 +19,72 @@ Eric requested that the team answer the following questions, replied to email wi
 - Are there any technologies that you are familiar with and would like to use?
 - Are there any technologies you'd like to try to learn this semester?
 
-####1:00pm - 2:00pm:
+#### 1:00pm - 2:00pm:
 Read the 90 page zenhub book
 
-####3:00pm - 4:00pm
+#### 3:00pm - 4:00pm
 Set up Skype for business for upcoming Skype call
 
-####4:00pm - 5:00pm
+#### 4:00pm - 5:00pm
 Engaged in skype chat with Eric Maino and other group members about our project, floated ideas around for possible problems to tackle, and discussed what common problems and hurdles arise when trying to do a deep learning project. 
 
 
-##1/18/2017:
-####8:00pm - 9:30pm
+## 1/18/2017:
+#### 8:00pm - 9:30pm
 Added information to prospectus and discussed some of the possible data sets that a neural network could work on, such as yeast genomes, music, or sign langauge.
 
-##1/29/2017:
+## 1/29/2017:
 
-####1:00pm - 2:00pm
+#### 1:00pm - 2:00pm
 Studied linear regression and the minimum squared error.
 
-####2:00pm - 3:00pm
+#### 2:00pm - 3:00pm
 Learned about the math behind gradient descent for linear regression algorithms.
 
-####4:00pm - 4:30pm
+#### 4:00pm - 4:30pm
 Reviewed the python language, in case we end up using it. Python seems quite similar to ruby with differing syntax.
 
-##1/30/2017
-####8:00pm - 11:00pm
+## 1/30/2017
+#### 8:00pm - 11:00pm
 Talked with group and worked on slides for the feasibility presentation
 
-##2/1/2017
-####8:00pm - 8:20pm
+## 2/1/2017
+#### 8:00pm - 8:20pm
 installed Imebra, downloaded all the necessary files, built with cmake and ant, made sure libraries linked correctly with g++;
 
-####8:20pm - 10:30pm:
+#### 8:20pm - 10:30pm:
 Created a small working example of pulling header and image data off a Dicom file
 
-##2/9/2017
-####9:00am - 11:00am
+## 2/9/2017
+#### 9:00am - 11:00am
 Read through mark's neural network to try and get an understanding of how everything worked
 
-##2/12/2017
-####8:00pm - 9:30pm
+## 2/12/2017
+#### 8:00pm - 9:30pm
 Continued reading the lean start up book
 
-##2/14/2017
-####7:30am - 10:0am
+## 2/14/2017
+#### 7:30am - 10:0am
 Refreshed on gradient descent and implemented a simple gradient descent algorithm on two dimensional data
 
-##2/20/2017
-####6:00pm - 7:00pm
+## 2/20/2017
+#### 6:00pm - 7:00pm
 Review methods of turning pixelized data into a feature vector, started reading the data bowl tutorial.
 
-#2/22/2017
-####10:00am - 11:30am
+# 2/22/2017
+#### 10:00am - 11:30am
 worked on presentation for the next day
 
-#2/26/2017
-####11:00am - 1:30pm
+# 2/26/2017
+#### 11:00am - 1:30pm
 Followed a preprocessing tutorial over visual information, got the sample data set extracted locally, and installed necessary libraries including python3/pip3. Successfully extracted DICOM file information into 3d visualization of different tissues.
-####1:30pm - 3:00pm
+#### 1:30pm - 3:00pm
 looked up different object serializers such as json and hdf5 to see if it would be easy to use a library to write array data to file in python and read back. Nothing seemed very useful
 
-#2/28/2017
-####10:00am - 1:10pm
+# 2/28/2017
+#### 10:00am - 1:10pm
 created a method in python to loop over every patients data and write the preprocessed information into a file with a custom structure. Created another python function to read it back in for testing, and then created a c++ function based off of it to read the data into a 3 dimensional vector so it can be used by ANN or further processed in some way.
 
-#3/02/2017
-####10:00am - 12:30am
+# 3/02/2017
+#### 10:00am - 12:30am
 Trying to figure out how to reshape all images to the exact same size without too much distortion, looked into b-splines cubic, linear and other transformation techniques to see if any of them might be a good candidate. Also looked at the tutorial further to understand it better, including things such an zoom interpolation, marching_cubes, and the techniques employed to separate lungs out from other tisssue.
