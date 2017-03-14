@@ -1,4 +1,4 @@
-## Running Total: 29 Hours 40 Minutes
+## Running Total: 32 Hours 10 Minutes
 # Pre-Sprint
 
 ## 1/11/2017: 
@@ -86,5 +86,9 @@ looked up different object serializers such as json and hdf5 to see if it would 
 created a method in python to loop over every patients data and write the preprocessed information into a file with a custom structure. Created another python function to read it back in for testing, and then created a c++ function based off of it to read the data into a 3 dimensional vector so it can be used by ANN or further processed in some way.
 
 # 3/02/2017
-#### 10:00am - 12:30am
+#### 10:00am - 12:30pm
 Trying to figure out how to reshape all images to the exact same size without too much distortion, looked into b-splines cubic, linear and other transformation techniques to see if any of them might be a good candidate. Also looked at the tutorial further to understand it better, including things such an zoom interpolation, marching_cubes, and the techniques employed to separate lungs out from other tisssue.
+
+# 3/14/2017
+#### 10:00am - 12:30pm
+Looked at how the dicom library read in the dicom and realized that my assumptions on the array shape were a little off, SciPy and NumPy documentation sites were offline so trying to implement 3d interpolation will have to be done later, in the meantime started looking over 3d interpolation tutorials and printing out the shapes of a few of the files to see what they should be normalized to.
