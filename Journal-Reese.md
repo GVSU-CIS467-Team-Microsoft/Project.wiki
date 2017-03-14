@@ -1,11 +1,10 @@
-##Running Total: 29 Hours 40 Minutes
+## Running Total: 29 Hours 40 Minutes
+# Pre-Sprint
 
-#Pre-Sprint
-
-##1/11/2017: 
+## 1/11/2017: 
 Sent an email to mark detailing my class and work schedule so that we could determine a decent time to talk to Eric via Skype.
 
-##1/12/2017: 
+## 1/12/2017: 
 Acquired the book 'Lean Startup' and began the first few chapters. 
 
 ##1/13/2017: 
