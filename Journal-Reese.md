@@ -94,5 +94,5 @@ Trying to figure out how to reshape all images to the exact same size without to
 Looked at how the dicom library read in the dicom and realized that my assumptions on the array shape were a little off, SciPy and NumPy documentation sites were offline so trying to implement 3d interpolation will have to be done later, in the meantime started looking over 3d interpolation tutorials and printing out the shapes of a few of the files to see what they should be normalized to.
 
 # 3/16/2017
-#### 9:00am - 11:30am
+#### 8:50am - 11:20am
 Scipy and Numpy documentation are back up, which makes finding the correct functionality to interpolate a 3d array to the correct dimensions fairly trivial now. Wrote a function to set all preprocessed information to the exact same 3d shape for the ANN, started running it over all the test data and will allow it to continue to run until I get back from work later tonight, hopefully it will have gotten through all the files, python is pretty slow for this kind of work.
