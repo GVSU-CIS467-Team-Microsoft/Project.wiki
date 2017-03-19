@@ -1,4 +1,4 @@
-## Running Total: 34 Hours 40 Minutes
+## Running Total: 37 Hours 40 Minutes
 # Pre-Sprint
 
 ## 1/11/2017: 
@@ -96,3 +96,7 @@ Looked at how the dicom library read in the dicom and realized that my assumptio
 # 3/16/2017
 #### 8:50am - 11:20am
 Scipy and Numpy documentation are back up, which makes finding the correct functionality to interpolate a 3d array to the correct dimensions fairly trivial now. Wrote a function to set all preprocessed information to the exact same 3d shape for the ANN, started running it over all the test data and will allow it to continue to run until I get back from work later tonight, hopefully it will have gotten through all the files, python is pretty slow for this kind of work.
+
+# 3/19/2017
+#### 11:00am - 2:00pm
+Fixed some issues with the preprocessing python code after I noticed some of the data didn't look right, tracked it down and found out I accidently put some operations out of order. Modified the C code to take a directory name and integer instead of the exact file to make it easy to loop through, and flattened out the array it returns so the ANN can use it effectively. Re-ran the preprocessing on the sample data after.
