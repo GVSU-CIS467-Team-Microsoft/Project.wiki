@@ -85,8 +85,10 @@ Worked through the preprocessing code that Reese did and tried to follow through
 ### 6:00 a.m. - 10:00 a.m.  
 Continued working on multi-threading the preprocessing code. I came to the realization that even with all 6 cores of my home desktop running, it would take over 12 hours to process all the data, so I gave up on multi-threading the python code itself. Instead I rewrote it to only process a single patient specified via command line input rather than the entire directory of patients. That way I could create a bash script to run it. It was my intention to take a page out of Ron's book and create a bash script to run on all of the arch/eos/datacomm machines.  
 
-7:00 p.m. - 12:00 a.m.  
+### 7:00 p.m. - 12:00 a.m.  
 Brought the stage 1 dataset to the arch lab on my portable hard drive so that I wouldn't have to worry about transferring the data over sftp or redownloading it. That didn't work out so well - CentOS can't read the NTFS file system on my portable hard drive. I was able to transfer over a few gigs with a flash drive for testing purposes, though. Set up SSH keys and created a bash script to run on all available lab machines (it checks for users other than myself before using the machine). By virtue of creating a new process for each patient, it is effectively multithreaded as well, albeit inefficiently. Quickly ran in to problems with the output data surpassing my quota, even with only a tiny portion of the data set.  
 
-1:00 a.m. - 3:30 a.m.  
+## 3/19/17
+
+### 1:00 a.m. - 3:30 a.m.  
 Went home and created a single machine multi-threaded version of the script I wrote previously, so as to at least get some of the data preprocessing done overnight. Reformatted my portable hard drive in to another file format and recopied the data to it (well, it's running now anyway...)
