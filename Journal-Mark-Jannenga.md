@@ -1,4 +1,4 @@
-## Running total: 37 hours, 40 minutes  
+## Running total: 55 hours, 10 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -73,4 +73,20 @@ Downloaded, installed, and configured the necessary libraries and tools to run t
 Was finally able to get the data successfully extracted. Turns out there was an issue with 7zip on Linux, so I had to extract it in Windows. I wasn't able to do much while waiting for it to extract aside from talk with Ron on Slack, since I needed to be in Linux to work. Extraction took about an hour and a half. Once that was finally done I spent about a litte more than an hour writing a bash script that separates the testing set and the training set.  
 
 ### 7:00 p.m. - 5:15 a.m.
-Started work on a new branch to create a feature vector for a DICOM image file. Did some research into different methods of pre-processing the data. Unfortunately every example I could find was in Python, I'll have to talk to the group about maybe doing a little bit of Python work. Worked with Ron to get our GitHub issues and milestones set up the way they should have been a while ago. Ron and I wrote the sprint 1 report collaboratively on a Google doc, then I copied it into the wiki. Extensive Slack communication throughout the night.
+Started work on a new branch to create a feature vector for a DICOM image file. Did some research into different methods of pre-processing the data. Unfortunately every example I could find was in Python, I'll have to talk to the group about maybe doing a little bit of Python work. Worked with Ron to get our GitHub issues and milestones set up the way they should have been a while ago. Ron and I wrote the sprint 1 report collaboratively on a Google doc, then I copied it into the wiki. Extensive Slack communication throughout the night.  
+
+## 3/17/2017  
+
+### 10:30 p.m. - 4:30 a.m.  
+Worked through the preprocessing code that Reese did and tried to follow through the tutorial that he followed on Kaggle. Running the code was extremely slow, so I started work on multi-threading the python code. First I had to learn how to do multi-threading in python. I made some progress, but there's a bug with the multithreaded python code I never quite worked out.
+
+## 3/18/2017  
+
+### 6:00 a.m. - 10:00 a.m.  
+Continued working on multi-threading the preprocessing code. I came to the realization that even with all 6 cores of my home desktop running, it would take over 12 hours to process all the data, so I gave up on multi-threading the python code itself. Instead I rewrote it to only process a single patient specified via command line input rather than the entire directory of patients. That way I could create a bash script to run it. It was my intention to take a page out of Ron's book and create a bash script to run on all of the arch/eos/datacomm machines.  
+
+7:00 p.m. - 12:00 a.m.  
+Brought the stage 1 dataset to the arch lab on my portable hard drive so that I wouldn't have to worry about transferring the data over sftp or redownloading it. That didn't work out so well - CentOS can't read the NTFS file system on my portable hard drive. I was able to transfer over a few gigs with a flash drive for testing purposes, though. Set up SSH keys and created a bash script to run on all available lab machines (it checks for users other than myself before using the machine). By virtue of creating a new process for each patient, it is effectively multithreaded as well, albeit inefficiently. Quickly ran in to problems with the output data surpassing my quota, even with only a tiny portion of the data set.  
+
+1:00 a.m. - 3:30 a.m.  
+Went home and created a single machine multi-threaded version of the script I wrote previously, so as to at least get some of the data preprocessing done overnight. Reformatted my portable hard drive in to another file format and recopied the data to it (well, it's running now anyway...)
