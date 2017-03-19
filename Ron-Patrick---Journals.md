@@ -125,3 +125,5 @@ Cuda version can now tackle the MNIST dataset with ease.  Time now is 5:15am.  W
 3/6/17 - 3/10/17  Pretty much worked on this all week.  Other than occasionally applying for internships, this project was all I worked on.  Made a completely new version and a new branch called MPIversion.  Got the Cuda version working as well as I can with this algorithm.  Made another version with OpenMPI that seems to run a little better on a small cluster of eos computers.  
 (total time 201h 30m)
 
+3/11/17 - 3/17/17  Worked about 8 hours total during this time.  I can't do all the work.
+(total time 209h 30m)
