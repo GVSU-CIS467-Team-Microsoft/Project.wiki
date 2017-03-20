@@ -1,4 +1,4 @@
-## Running total: 60 hours, 10 minutes  
+## Running total: 63 hours, 10 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -94,4 +94,7 @@ Brought the stage 1 dataset to the arch lab on my portable hard drive so that I 
 Went home and created a single machine multi-threaded version of the script I wrote previously, so as to at least get some of the data preprocessing done overnight. Reformatted my portable hard drive in to another file format and recopied the data to it (well, it's running now anyway...)  
 
 ### 4:00 p.m. - 9:00 p.m.
-Work more in the labs to get the preprocessing parallelized. Rather than trying to copy the whole data set to my EOS account, I instead wrote a script to copy 1 patient to my EOS account from my external hard drive, then fire off a process to run on one of the lab computers to run preprocessing on it, then move the output back to the external, then delete the local copy of the patient data. I still ran into some problems running into my quota, but I'm fairly certain it's just a synchronization issue (every computer in all 3 labs sees that I have a little space available and tries to copy something all at once). Hopefully I won't have to go much further with this batch-wise thing if we can get a dedicated partition or directory on EOS to work from. I intend to talk to Lawrence about that this week. As is it's a good proof of concept that the preprocessing can indeed be parrallelized.
+Work more in the labs to get the preprocessing parallelized. Rather than trying to copy the whole data set to my EOS account, I instead wrote a script to copy 1 patient to my EOS account from my external hard drive, then fire off a process to run on one of the lab computers to run preprocessing on it, then move the output back to the external, then delete the local copy of the patient data. I still ran into some problems running into my quota, but I'm fairly certain it's just a synchronization issue (every computer in all 3 labs sees that I have a little space available and tries to copy something all at once). Hopefully I won't have to go much further with this batch-wise thing if we can get a dedicated partition or directory on EOS to work from. I intend to talk to Lawrence about that this week. As is it's a good proof of concept that the preprocessing can indeed be parrallelized.  
+
+### 10:00 p.m. - 1:00 a.m.
+Merged and finalized branches for sprint 2 and worked with Ron and Reese to write the sprint 2 report.
