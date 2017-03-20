@@ -1,4 +1,4 @@
-## Running Total: 37 Hours 40 Minutes
+## Running Total: 40 Hours 40 Minutes
 # Pre-Sprint
 
 ## 1/11/2017: 
@@ -100,3 +100,6 @@ Scipy and Numpy documentation are back up, which makes finding the correct funct
 # 3/19/2017
 #### 11:00am - 2:00pm
 Fixed some issues with the preprocessing python code after I noticed some of the data didn't look right, tracked it down and found out I accidently put some operations out of order. Modified the C code to take a directory name and integer instead of the exact file to make it easy to loop through, and flattened out the array it returns so the ANN can use it effectively. Re-ran the preprocessing on the sample data after.
+
+#### 8:00pm - 11:00pm
+Talking with the group on slack about what everyone was doing and getting caught up on recent events, trying to troubleshoot and get code working on eachother's machines and writing the report that's due tuesday.
