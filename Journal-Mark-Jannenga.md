@@ -1,4 +1,4 @@
-## Running total: 55 hours, 10 minutes  
+## Running total: 60 hours, 10 minutes  
 
 ## 1/10/2017  
 ~5 min  
