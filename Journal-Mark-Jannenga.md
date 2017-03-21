@@ -1,4 +1,4 @@
-## Running total: 63 hours, 55 minutes  
+## Running total: 64 hours, 15 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -102,4 +102,7 @@ Merged and finalized branches for sprint 2 and worked with Ron and Reese to writ
 ## 3/20/17  
 
 ### 7:15 p.m. - 8:00 p.m.  
-Quickly threw together the start of a presentation. Waiting on Reese and Ron to become available to flesh it out.
+Quickly threw together the start of a presentation. Waiting on Reese and Ron to become available to flesh it out.  
+
+### 10:30 p.m. - 10:50 p.m.  
+Did some more work on the sprint 2 presentation once Reese and Ron were online.
