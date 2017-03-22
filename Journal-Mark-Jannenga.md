@@ -1,4 +1,4 @@
-## Running total: 64 hours, 15 minutes  
+## Running total: 65 hours, 0 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -105,4 +105,9 @@ Merged and finalized branches for sprint 2 and worked with Ron and Reese to writ
 Quickly threw together the start of a presentation. Waiting on Reese and Ron to become available to flesh it out.  
 
 ### 10:30 p.m. - 10:50 p.m.  
-Did some more work on the sprint 2 presentation once Reese and Ron were online.
+Did some more work on the sprint 2 presentation once Reese and Ron were online.  
+
+## 3/21/17  
+
+### 1:00 p.m. - 1:45 p.m.  
+Cleaned up some disk space on EOS and copied over a handful of patient files and left them there for testing remotely. Sent Lawrence an email about  getting some space on the network.
