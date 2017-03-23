@@ -1,4 +1,4 @@
-## Running total: 65 hours, 0 minutes  
+## Running total: 73 hours, 0 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -110,4 +110,12 @@ Did some more work on the sprint 2 presentation once Reese and Ron were online.
 ## 3/21/17  
 
 ### 1:00 p.m. - 1:45 p.m.  
-Cleaned up some disk space on EOS and copied over a handful of patient files and left them there for testing remotely. Sent Lawrence an email about  getting some space on the network.
+Cleaned up some disk space on EOS and copied over a handful of patient files and left them there for testing remotely. Sent Lawrence an email about  getting some space on the network.  
+
+## 3/22/17  
+
+### 1:00 p.m. - 6:00 p.m.  
+Reworked the original preprocessing script that I had made to run on all the lab computers. Changed it to dynamically check for other active users during execution rather than just getting a list of available hosts at the start since some computers might open up during execution and new users might log on to machines that I was using. Also updated the script to make more efficient use of resources by limiting the number of active threads on a given machine - too many threads could force the machine to start using swap space, and there's no need to have more threads than there are cores available anyway. Theoretically if I had access to enough space on the network to store the data on all machines were available, it could process all the patients in under 10 minutes. Realistically it likely would run into a bottleneck from the hard drive read/write speeds before that, and all the machines are never available anyway.  
+
+### 7:30 p.m. - 10:30 p.m.  
+Made the same changes to the batch processing version of my preprocessing script as mentioned above, and went in to the labs with my portable hard drive to test it. Batch size is limited to about 40 patients at a time which means 2 roughly 2 hours to complete preprocessing of the entire data set. I ran it for about half an hour and got 1/4 of the data set processed so that's not just an estimate. I didn't bother letting it go through the entire dataset because Ron and Reese were discussing changing the preprocessing algorithm on slack.
