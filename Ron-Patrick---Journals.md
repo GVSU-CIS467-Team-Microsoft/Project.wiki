@@ -127,3 +127,5 @@ Cuda version can now tackle the MNIST dataset with ease.  Time now is 5:15am.  W
 
 3/11/17 - 3/17/17  Worked about 8 hours total during this time.  I can't do all the work.
 (total time 209h 30m)
+
+3/24/17 - 2:00Am   Working overnight on this and through the morning probably.  This is the best time to experiment with clusters of computers anyway.
