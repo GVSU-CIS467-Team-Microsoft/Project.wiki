@@ -1,4 +1,4 @@
-## Running Total: 40 Hours 40 Minutes
+## Running Total: 42 Hours 40 Minutes
 # Pre-Sprint
 
 ## 1/11/2017: 
@@ -103,3 +103,7 @@ Fixed some issues with the preprocessing python code after I noticed some of the
 
 #### 8:00pm - 11:00pm
 Talking with the group on slack about what everyone was doing and getting caught up on recent events, trying to troubleshoot and get code working on eachother's machines and writing the report that's due tuesday.
+
+# 3/25/2017
+#### 1:00pm - 3:00pm
+Looked over the azure links and started familiarizing myself with all of the different options, looked through the user groups and resources, resource groups, vm's, scale sets, etc. And tried to figure out what kind of permissions were available. Read about scale sets and how the different azure resource groups work.
