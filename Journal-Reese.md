@@ -1,4 +1,4 @@
-## Running Total: 42 Hours 40 Minutes
+## Running Total: 49 Hours 40 Minutes
 # Pre-Sprint
 
 ## 1/11/2017: 
