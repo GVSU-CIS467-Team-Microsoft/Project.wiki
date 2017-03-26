@@ -107,3 +107,7 @@ Talking with the group on slack about what everyone was doing and getting caught
 # 3/25/2017
 #### 1:00pm - 3:00pm
 Looked over the azure links and started familiarizing myself with all of the different options, looked through the user groups and resources, resource groups, vm's, scale sets, etc. And tried to figure out what kind of permissions were available. Read about scale sets and how the different azure resource groups work.
+
+# 3/26/2017
+#### 9:00am - 4:00pm
+Set up ssh to correctly get into azure after eric set up the scale set and gave us access, looked at block usage for files and installed emacs on the server. Began working on writing the pre-processed files into binary and then reading them back out in c++ in order to save space on azure/eos. The files right now are a bit too large, this should cut the size of them into ~1/8th of their current size.
