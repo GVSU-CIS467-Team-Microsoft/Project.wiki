@@ -129,3 +129,4 @@ Cuda version can now tackle the MNIST dataset with ease.  Time now is 5:15am.  W
 (total time 209h 30m)
 
 3/24/17 - 2:00Am   Working overnight on this and through the morning probably.  This is the best time to experiment with clusters of computers anyway.
+3/27/17 - 10:30am  Work in progress.  Got all ten Azure computers ssh-key-rsa'd and working together.  Got the preprocessed files re-processed without extra zeros, commas, newline-chars.  Got OpenMPI ANN working on the cloud and learning...slowly.  Reduced the filesize (and therefore number of inputs) to the ANN by about 10Mb (was 37Mb now 29Mb)  Ummm...I still get more work done working with the EOS computers.  There's more of them and they all have twice as many cores in them.  Although I think the network within Azure is faster.  Work will be ongoing today.
