@@ -1,4 +1,4 @@
-## Running Total: 49 Hours 40 Minutes
+## Running Total: 51 Hours 40 Minutes
 # Pre-Sprint
 
 ## 1/11/2017: 
@@ -111,3 +111,7 @@ Looked over the azure links and started familiarizing myself with all of the dif
 # 3/26/2017
 #### 9:00am - 4:00pm
 Set up ssh to correctly get into azure after eric set up the scale set and gave us access, looked at block usage for files and installed emacs on the server. Began working on writing the pre-processed files into binary and then reading them back out in c++ in order to save space on azure/eos. The files right now are a bit too large, this should cut the size of them into ~1/8th of their current size.
+
+# 3/30/2017
+#### 11:00am - 1:00pm
+Was planning on sleeping until ~7-8am but I must still be sick because I slept ~13 hours. Ended up looking over the mpi code again and tried to think of ideas to reduce memory usage as we're using over 10gb when processing currently. Will continue to try to think of ways to reduce our input set or other ways of reducing memory so that the hidden layer can expand a bit.
