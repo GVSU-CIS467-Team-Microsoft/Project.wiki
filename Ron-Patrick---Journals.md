@@ -137,3 +137,7 @@ Cuda version can now tackle the MNIST dataset with ease.  Time now is 5:15am.  W
 3/29/17 - Got out of class about 10:30a started working then.  Now it's about 3:30pm.  I expect to be working on this today as late as I can stay awake.  Got a better initial Kaggle score than I expected.  Naturally, as a result, I'm excited about getting this thing to learn faster.
 .....I refactored this thing a little.  Now it's acting strange and I don't know why.  I'm taking a break.  8:10pm
 (total time 229h 40m)
+
+3/30/17 - Worked 6 hours on this.
+(total time 235h 40m)
+3/31/17 - work in progress.  Almost there...
