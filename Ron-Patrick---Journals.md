@@ -140,4 +140,4 @@ Cuda version can now tackle the MNIST dataset with ease.  Time now is 5:15am.  W
 
 3/30/17 - Worked 6 hours on this.
 (total time 235h 40m)
-3/31/17 - work in progress.  Almost there...
+3/31/17 - 10:30am work in progress.  Almost there...Dont' give me no April Fool's crap either, please.  I don't have time for that.
