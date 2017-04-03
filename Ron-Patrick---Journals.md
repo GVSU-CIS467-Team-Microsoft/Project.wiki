@@ -143,3 +143,8 @@ Cuda version can now tackle the MNIST dataset with ease.  Time now is 5:15am.  W
 3/31/17 - 10:30am work in progress.  Almost there...I got the ANN working with the Kaggle data and it does learn.  Made a few initial submissions.  0.60 was the best I could do at the moment. Learned some new tricks to process images with python3.  I think the masking functions will actually decrease the number of inputs while being able to keep the resolution the same for the individual slices of CT scans for the patients. 
 Anyway, it's 2:30am.  So 10:30am to 2:30am.  I should probably work on something else for a while.  Sleep is good.
 (total time 251h 40m)
+
+4/2/17 - Worked all day on this
+(total time 240h 40m)
+
+4/3/17 - Work in progress..5:30pm
