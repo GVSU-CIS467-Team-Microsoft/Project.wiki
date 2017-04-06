@@ -1,4 +1,4 @@
-## Running Total: 51 Hours 40 Minutes
+## Running Total: 55 Hours 40 Minutes
 # Pre-Sprint
 
 ## 1/11/2017: 
@@ -115,3 +115,7 @@ Set up ssh to correctly get into azure after eric set up the scale set and gave 
 # 3/30/2017
 #### 11:00am - 1:00pm
 Was planning on sleeping until ~7-8am but I must still be sick because I slept ~13 hours. Ended up looking over the mpi code again and tried to think of ideas to reduce memory usage as we're using over 10gb when processing currently. Will continue to try to think of ways to reduce our input set or other ways of reducing memory so that the hidden layer can expand a bit.
+
+# 4/4/2017
+#### 8:00am - 12:00am
+Looked over the code in azure and talked to Ron about how we might improve our results, read over his version of the pre-processing code to try and get an idea of what he's doing and asked a few questions about it. Researched the different ranges in HU values that might be a good match for lung tissue or cancer so that we can narrow down our threshhold values.
