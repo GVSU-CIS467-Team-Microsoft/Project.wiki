@@ -150,4 +150,9 @@ Anyway, it's 2:30am.  So 10:30am to 2:30am.  I should probably work on something
 4/3/17 - Work in progress..5:30pm - worked until 2:30am
 (total time 249h 40m)
 
-4/4/17 - 11:00am - work in progress...
+4/4/17 - 11:00am - work in progress...worked until about 5pm
+(total time 254h 40m)
+4/5/17 - 6am - blew up at the entire team.  Probably should have said those thing before.  It's really bad.  Neither of my other teammates are helping in any significant manner.  They don't have the success of the project in mind.  They just get done whatever they have time for.  Which makes no sense to me.  'Commit to a project and make it work' seems like a better philosophy to me.  Python is not my forte.  Image processing isn't either.  My other teammates could've been working on those things during Spring Break.  I'm sure they had a little time in there somewhere.  Everyone needs a vacation or two, but still.  I worked on this until about 2pm, but I had class from 8am to 10am. 
+(total time 230h 40m)
+4/5/17 10:30am - work in progress...worked until 2:45pm  Need to do something else.  Anything else today.
+(total time 235h 0m)
