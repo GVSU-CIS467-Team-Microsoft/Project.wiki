@@ -1,4 +1,4 @@
-## Running total: 73 hours, 30 minutes  
+## Running total: 80 hours, 0 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -127,4 +127,16 @@ Ran into Lawrence and asked him about getting additional storage on EOS. He said
 
 ## 3/24/17  
 ~15 minutes  
-Swung by the lab to see if I could access the research drive and the files Ron but up there. I could not. Sent Lawrence an email about it.
+Swung by the lab to see if I could access the research drive and the files Ron but up there. I could not. Sent Lawrence an email about it.  
+
+## 4/3/17  
+### 9:00 a.m. - 12:00 p.m.
+Drove downtown to meet up with Eric and Ron. Mostly we just chatted and got to know Eric.  
+
+## 4/7/17
+~2 hours  
+Got started on the poster for PCEC Project day.  
+
+## 4/9/17  
+### 5:00 p.m. - 6:30 p.m.  
+Merged the work the Reese and I did separately into the preprocessing branch, resolved conflicts, then merged into main. Tried to test it to make sure it all still works but apparently I no longer have permission to access the data on the eos /research drive. I don't think this particular bit of code is in use anyway.
