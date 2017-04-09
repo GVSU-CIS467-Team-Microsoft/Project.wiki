@@ -1,4 +1,4 @@
-## Running Total: 55 Hours 40 Minutes
+## Running Total: 62 Hours 40 Minutes
 # Pre-Sprint
 
 ## 1/11/2017: 
@@ -119,3 +119,11 @@ Was planning on sleeping until ~7-8am but I must still be sick because I slept ~
 # 4/4/2017
 #### 8:00am - 12:00am
 Looked over the code in azure and talked to Ron about how we might improve our results, read over his version of the pre-processing code to try and get an idea of what he's doing and asked a few questions about it. Researched the different ranges in HU values that might be a good match for lung tissue or cancer so that we can narrow down our threshhold values.
+
+# 4/6/2017
+#### 7:40am - 11:40am
+Started working on using a integers to do floating point math instead of floats to save space, this took a couple hours but after talking to Ron he didn't think it would make a significant impact or be worth the refactor so I dropped it. Discussed a few ideas on how things might be improved but due to time remaining on the project we left off not really finding anything decent to implement. Then ate a lunch before heading out.
+
+# 4/8/2017
+#### 9:00am - 12:00am
+Took the outline for the poster Mark had and filled it in, added sections about pre-processing, issues, neural networks, etc. along with some visuals to go along with them, it's done now except for the "resources" and "results" section which will be filled in with any online resources we used and the final result submissions that are due soon respectively.
