@@ -170,3 +170,6 @@ Anyway, it's 2:30am.  So 10:30am to 2:30am.  I should probably work on something
 4/5/17 10:30am - work in progress...worked until 2:45pm  Need to do something else.  Anything else today.
 
 (total time 235h 0m)
+
+4/9/17 Made three submissions to Kaggle yesterday.  Made one this morning.  I pretty much work on this every day.  I don't log every time I work.  So these hours spent are not near the real amount of hours spent on this project.  Work on this all since noon today.
+
