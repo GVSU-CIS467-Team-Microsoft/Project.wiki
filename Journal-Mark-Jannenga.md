@@ -1,4 +1,4 @@
-## Running total: 80 hours, 0 minutes  
+## Running total: 83 hours, 30 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -139,4 +139,7 @@ Got started on the poster for PCEC Project day.
 
 ## 4/9/17  
 ### 5:00 p.m. - 6:30 p.m.  
-Merged the work the Reese and I did separately into the preprocessing branch, resolved conflicts, then merged into main. Tried to test it to make sure it all still works but apparently I no longer have permission to access the data on the eos /research drive. I don't think this particular bit of code is in use anyway.
+Merged the work the Reese and I did separately into the preprocessing branch, resolved conflicts, then merged into main. Tried to test it to make sure it all still works but apparently I no longer have permission to access the data on the eos /research drive. I don't think this particular bit of code is in use anyway.  
+
+### 7:30 p.m. - 11:00 p.m.  
+Wrote up the Sprint 3 report. Started working on retroactively creating issues for Sprint 3 so that we can actually generate a burndown chart for this sprint.
