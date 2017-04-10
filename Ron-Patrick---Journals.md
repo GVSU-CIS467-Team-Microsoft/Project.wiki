@@ -171,5 +171,6 @@ Anyway, it's 2:30am.  So 10:30am to 2:30am.  I should probably work on something
 
 (total time 235h 0m)
 
-4/9/17 Made three submissions to Kaggle yesterday.  Made one this morning.  I pretty much work on this every day.  I don't log every time I work.  So these hours spent are not near the real amount of hours spent on this project.  Work on this all since noon today.
+4/9/17 Made three submissions to Kaggle yesterday.  Made one this morning.  I pretty much work on this every day.  I don't log every time I work.  So these hours spent are not near the real amount of hours spent on this project.  Worked on this all day since noon today.
 
+4/10/17 Worked from 9pm to 2am with morning -- merging code for sprint 3 now
