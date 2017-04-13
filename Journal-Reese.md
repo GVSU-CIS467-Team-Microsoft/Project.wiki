@@ -1,4 +1,4 @@
-## Running Total: 62 Hours 40 Minutes
+## Running Total: 66 Hours 40 Minutes
 # Pre-Sprint
 
 ## 1/11/2017: 
@@ -127,3 +127,8 @@ Started working on using a integers to do floating point math instead of floats 
 # 4/8/2017
 #### 9:00am - 12:00am
 Took the outline for the poster Mark had and filled it in, added sections about pre-processing, issues, neural networks, etc. along with some visuals to go along with them, it's done now except for the "resources" and "results" section which will be filled in with any online resources we used and the final result submissions that are due soon respectively.
+
+# 4/9/2017 - 4/13/2017
+
+#### Uncertain
+I've done some work over the last couple of days on the presentation, paper, research into the different forms of neural networks and messed around with some ideas for the projects. Most of these were in 30 minute blocks, and I forgot to update as I did them. I'll try to update small blocks more frequently but for this instance I'm just conglomerating them into this block, they total roughly ~4 hours.
