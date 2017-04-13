@@ -1,4 +1,4 @@
-## Running total: 84 hours, 0 minutes  
+## Running total: 85 hours, 0 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -145,4 +145,8 @@ Merged the work the Reese and I did separately into the preprocessing branch, re
 Wrote up the Sprint 3 report. Started working on retroactively creating issues for Sprint 3 so that we can actually generate a burndown chart for this sprint.  
 
 ### 11:30 p.m. - 12:00 a.m.  
-Finished creating issues on GitHub
+Finished creating issues on GitHub  
+
+### 4/11/17  
+~1 hour  
+Finished up work on the PCEC project day poster
