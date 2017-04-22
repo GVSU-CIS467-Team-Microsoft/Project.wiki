@@ -1,4 +1,4 @@
-## Running total: 85 hours, 0 minutes  
+## Running total: 85 hours, 45 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -149,4 +149,11 @@ Finished creating issues on GitHub
 
 ### 4/11/17  
 ~1 hour  
-Finished up work on the PCEC project day poster
+Finished up work on the PCEC project day poster  
+
+### 4/21/17  
+## 7:00 a.m. - 7:15 a.m.  
+Printed out, signed, scanned, and email the IP waiver and Sponsor Acceptance forms to Eric.  
+
+## 8:45 p.m. - 9:15 p.m.  
+Wrote up a title and abstract for the project. Turns out Ron already did it.
