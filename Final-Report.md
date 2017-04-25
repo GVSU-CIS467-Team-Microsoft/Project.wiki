@@ -59,7 +59,7 @@ The ultimate effect of this work did most certainly serve the public good. Lung 
 
 #### 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.  
 
-At the beginning of this project, most member of the group knew nothing or almost nothing about artificial intelligence. We learned a great deal about the topic, specifically about artificial neural networks in the process of working on this project. As work progressed, we found ourselves learning more about parallelization on multiple machines through a variety of methods, from simple SSH scripts to the OpenMPI library.
+At the beginning of this project, most members of the group knew nothing or almost nothing about artificial intelligence. We learned a great deal about the topic, specifically about artificial neural networks, in the process of working on this project. As work progressed, we found ourselves learning more about parallelization on multiple machines through a variety of methods, from simple SSH scripts to the OpenMPI library.
 
 #### 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.  
 
