@@ -1,4 +1,4 @@
-## Running total: 85 hours, 45 minutes  
+## Running total: 93 hours, 0 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -156,4 +156,11 @@ Finished up work on the PCEC project day poster
 Printed out, signed, scanned, and email the IP waiver and Sponsor Acceptance forms to Eric.  
 
 ## 8:45 p.m. - 9:15 p.m.  
-Wrote up a title and abstract for the project. Turns out Ron already did it.
+Wrote up a title and abstract for the project. Turns out Ron already did it.  
+
+### 4/24/17
+## 2:30 p.m. - 4:00 p.m.  
+Got started on the final report. Created a Google doc and shared it with the team.
+
+## 5:00 p.m. 10:45 p.m.  
+Finished the final report and uploaded it to the wiki. Worked on the presentation slides for the final presentation, and wrote and practiced what I was going to say for the lightning talk. Discussed how we were going to do the video and figured out what software we were going to use to record it.
