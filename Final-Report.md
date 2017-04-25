@@ -37,7 +37,7 @@ Each computer in the cluster processes it’s separate portion of the entire dat
 
 The program shows it is possible to train an ANN to learn the entire training set with a simple 163,000 x 7 x 1 neural network.  However, such a small network will not generalize well and doesn’t make accurate predictions on patients files it has never seen before.  Also the selected amount of 163,000 input pixels is a very, very small proportion of the actual size of each patient’s 3D model of their lungs.  Many different variations of input image sizes and hidden layers numbers and sizes were experimented with.  Some of which took half an hour to process one epoch.  Each of those were given enough time to succeed and process, but once the ANN begins, it’s nearly impossible to do anything else with the computer cores consumed by the artificial neural network.  You can see how running an experiment and seeing if it will bear fruit takes a lot of time.  The cluster of ten computers that our sponsor Microsoft provided worked well, but we could have used a lot more computers than that.    
 
-Parallelization
+## Parallelization
 
 The sheer size of the data set and computation complexity of the algorithms used led to problems with extremely long processing times. The stage 1 data, for example, consisted of more than 286,000 images from 1,596 patients, for a total of more than 140 GB. Our first preprocessing algorithm took approximately 3 minutes in order to complete the preprocessing of a single patient. Executing this algorithm sequentially on a single core would have taken approximately 3 days to complete. Even with multi-threading, this was a prohibitively long run time.
 
@@ -49,35 +49,35 @@ Although using EOS was able to get the preprocessing time down to under 30 minut
 
 In our initial prospectus document, we were unsure as to what, exactly, our project was going to be, although we had decided to do something with artificial intelligence. Due to this uncertainty, we chose to focus on principles that we thought might broadly apply to artificial intelligence. Many of these principles did come into play.  
 
-### 3.14. Maintain the integrity of data, being sensitive to outdated or flawed occurrences.  
+#### 3.14. Maintain the integrity of data, being sensitive to outdated or flawed occurrences.  
 
 One of the biggest challenges in the field of artificial intelligence is gathering the extremely large data sets required for the purposes of training a model. Flawed data and outliers are bound to arise. Fortunately, the data set that we used for this project was already assembled for us by Kaggle, and was free of any significant problems. Some flaws were introduced when we ran preprocessing -- for example sometimes the tray or bed the patient was lying on showed up in our 3d models -- but we did our best to locate these edge cases and correct for them.
 
-### 1.03. Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.  
+#### 1.03. Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.  
 
 The ultimate effect of this work did most certainly serve the public good. Lung cancer strikes an estimated 225,000 people annually in the United States, accounting for approximately $12 billion in health care costs. The Kaggle competition was conceived as part of Vice President Joe Biden’s “Cancer Moonshot” initiative, the aim of which is to achieve 10 years of progress in cancer diagnosis, prevention, and treatment in half that time. While our work certainly didn’t cure cancer or eliminate the need for radiologists, it was a step in the right direction.
 
-### 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.  
+#### 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.  
 
 At the beginning of this project, most member of the group knew nothing or almost nothing about artificial intelligence. We learned a great deal about the topic, specifically about artificial neural networks in the process of working on this project. As work progressed, we found ourselves learning more about parallelization on multiple machines through a variety of methods, from simple SSH scripts to the OpenMPI library.
 
-### 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.  
+#### 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.  
 
 Due to the relative lack of experience of several of the group members in the field of artificial intelligence, appropriate divisions of labor were not immediately apparent in the early stages of this project. This led to an imbalance of the work load. Each member of the group did eventually find an area in which they could contribute, but we could have done a better job with this.
 
-### 3.13. Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized.  
+#### 3.13. Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized.  
 
 The majority of the work done was based on existing material and knowledge that can be easily found, but most of it was done from scratch or through following open tutorials. All other data was supplied via Kaggle and authorization of sensitive material such as CT scans were given for any data used through Kaggle itself.
 
-### 7.04. Review the work of others in an objective, candid, and properly-documented way.  
+#### 7.04. Review the work of others in an objective, candid, and properly-documented way.  
 
 Each sprint the work of others was discussed among teammates and through the documents provided through the course itself. This allowed each member to document each other’s contributions in a structured and candid manner.
 
-### 6.06. Obey all laws governing their work, unless, in exceptional circumstances, such compliance is inconsistent with the public interest.  
+#### 6.06. Obey all laws governing their work, unless, in exceptional circumstances, such compliance is inconsistent with the public interest.  
 
 All laws were followed, no sensitive information was received without authorization nor was any information spread or disclosed in any form. There weren’t many laws that applied to our work and it was quite easy to meet all governing laws on the subject matter.
 
-### 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.  
+#### 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.  
 
 The goals and objectives of our venture were indeed achievable, although broad and somewhat vague. The goal was to enter and compete in the Kaggle competition for lung cancer detection, although no specific goals as to how well we placed were given initially. The overarching concepts were achieved by the end of the project however, and a neural network and supporting software were developed and deployed.
 
