@@ -1,4 +1,4 @@
-## Running total: 93 hours, 0 minutes  
+## Running total: 94 hours, 30 minutes  
 
 ## 1/10/2017  
 ~5 min  
@@ -147,20 +147,24 @@ Wrote up the Sprint 3 report. Started working on retroactively creating issues f
 ### 11:30 p.m. - 12:00 a.m.  
 Finished creating issues on GitHub  
 
-### 4/11/17  
+## 4/11/17  
 ~1 hour  
 Finished up work on the PCEC project day poster  
 
-### 4/21/17  
-## 7:00 a.m. - 7:15 a.m.  
+## 4/21/17  
+### 7:00 a.m. - 7:15 a.m.  
 Printed out, signed, scanned, and email the IP waiver and Sponsor Acceptance forms to Eric.  
 
 ## 8:45 p.m. - 9:15 p.m.  
 Wrote up a title and abstract for the project. Turns out Ron already did it.  
 
-### 4/24/17
-## 2:30 p.m. - 4:00 p.m.  
+## 4/24/17
+### 2:30 p.m. - 4:00 p.m.  
 Got started on the final report. Created a Google doc and shared it with the team.
 
-## 5:00 p.m. 10:45 p.m.  
-Finished the final report and uploaded it to the wiki. Worked on the presentation slides for the final presentation, and wrote and practiced what I was going to say for the lightning talk. Discussed how we were going to do the video and figured out what software we were going to use to record it.
+### 5:00 p.m. 10:45 p.m.  
+Finished the final report and uploaded it to the wiki. Worked on the presentation slides for the final presentation, and wrote and practiced what I was going to say for the lightning talk. Discussed how we were going to do the video and figured out what software we were going to use to record it.  
+
+## 4/25/17  
+### 1:30 p.m. - 3:00 p.m.
+Met up with the group on campus and made the video
