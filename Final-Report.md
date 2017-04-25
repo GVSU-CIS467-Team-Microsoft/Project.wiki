@@ -1,6 +1,6 @@
 # Detecting Lung Cancer with a Parallel Artificial Neural Network  
 
-### Capstone project 
+### Capstone Project 
 Ron Patrick
 Mark Jannenga
 Reese De Wind
