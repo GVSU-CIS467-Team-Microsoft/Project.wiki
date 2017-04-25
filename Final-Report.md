@@ -7,7 +7,7 @@ Reese De Wind
 
 ## Abstract  
 
-This project centered around a Kaggle.com data-mining/machine-learning competition.  The goal was to help improve early lung cancer detection in high-risk patients using machine learning and image processing of CT scans.  Teams were only allowed to use open source software.  We constructed an artificial neural network from scratch to assist in making predictions and parallelized the code several different ways as the data set is very large and computation intensive.  The final version runs on a scalable cluster of computers using OpenMPI and other parallel open source libraries.
+This project centered around a Kaggle.com data-mining/machine-learning competition.  The goal was to help improve early lung cancer detection in high-risk patients using machine learning and image processing of CT scans.  Teams were only allowed to use open source software.  We constructed an artificial neural network from scratch to assist in making predictions and parallelized the code several different ways as the data set is very large and computationally intensive.  The final version runs on a scalable cluster of computers using OpenMPI and other parallel open source libraries.
 
 ## Introduction  
 
